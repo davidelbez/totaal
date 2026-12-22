@@ -71,7 +71,7 @@ Keep in `wiki/log.md` the current month and the last 7 days of the previous mont
 Write the result in `wiki/reports/lint/lint-YYYY-MM-DD.md`, with the number of pages read. Say what was not checked, never "0 block" for it.
 **Block** (fix before closing):
 - frontmatter that is unclosed or is not valid YAML, including an unquoted value starting with `{`;
-- a relative link in a page or in the index whose target does not exist;
+- a relative link in a page or in the index whose target does not exist (examples in code aside);
 - `wiki/index.md` missing; `wiki/hot.md` above 800 words;
 - a leftover conflict marker in any file.
 **Quality** (list, fix when obvious):
