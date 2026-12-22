@@ -6,9 +6,9 @@ A scheduled task holds a **pointer** to its trunk in the wiki, never a copy of t
 ```
 You are <Name>'s morning routine at <Company>.
 1. Attach the GitHub repository <owner/name> with push access and clone it.
-2. Run: sh scripts/wiki_start.sh <name> routine
+2. Read wiki/procedures.md and follow "Open the wiki" (<name>, routine).
 3. Read wiki/routines/morning.md (the trunk) and wiki/preferences/<name>.md, then execute the trunk phase by phase.
-Rules you must keep even if you read nothing else: commit only with scripts/wiki_commit.sh (it knows the mode; in team mode it never touches main); never stop on a question (decide, write which reading you took, put decisions in the report); a tool that failed means "unknown", never "nothing"; get today's date from the system clock; end with "what could this run have done better".
+Rules you must keep even if you read nothing else: commit only as "Commit" in wiki/procedures.md says (named files only; in team mode never on main); never stop on a question (decide, write which reading you took, put decisions in the report); a tool that failed means "unknown", never "nothing"; get today's date from the system clock; end with "what could this run have done better".
 ```
 
 ## Daily arbitration (team mode, one owner, cloud, weekdays before the team starts)
@@ -28,7 +28,7 @@ Attach <owner/name> with push access, clone it, read wiki/routines/weekly-hygien
 ```
 You are the evening tuning of <Company> for <Name>.
 1. Attach <owner/name> with push access and clone it.
-2. Run: sh scripts/wiki_start.sh <name> routine
+2. Read wiki/procedures.md and follow "Open the wiki" (<name>, routine).
 3. Read wiki/routines/tuning.md and wiki/preferences/<name>.md, then execute.
 Rules: never skip the fine reading of sessions; package changed plugins tonight; no account topics in this report.
 ```
@@ -36,12 +36,12 @@ Rules: never skip the fine reading of sessions; package changed plugins tonight;
 ## Onboarding check-ins (one-shot, per newcomer: day 1 evening, day 7, day 30)
 ```
 Onboarding check-in <day> for <Name> at <Company>.
-Attach <owner/name> with push access, clone it, run sh scripts/wiki_start.sh <name> routine onboarding, read wiki/routines/onboarding-checkins.md and execute the <day> check-in. Report to <Name> and to <Manager>.
+Attach <owner/name> with push access, clone it, follow "Open the wiki" in wiki/procedures.md (<name>, routine, onboarding), read wiki/routines/onboarding-checkins.md and execute the <day> check-in. Report to <Name> and to <Manager>.
 ```
 
 ## Weekly product-feedback synthesis (one owner, cloud)
 ```
-Attach <owner/name> with push access, clone it, run sh scripts/wiki_start.sh <name> routine feedback, read wiki/routines/product-feedback-weekly.md and execute it.
+Attach <owner/name> with push access, clone it, follow "Open the wiki" in wiki/procedures.md (<name>, routine, feedback), read wiki/routines/product-feedback-weekly.md and execute it.
 ```
 
 ## Spacing and limits

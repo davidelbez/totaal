@@ -1,10 +1,10 @@
----
+```yaml
 type: concept
 slug: glossary
 title: "Glossary"
 status: active
 last_updated: {{DATE}}
----
+```
 
 # Glossary
 

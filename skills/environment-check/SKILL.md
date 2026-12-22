@@ -18,7 +18,7 @@ Never write "impossible", "no access" or "there is no tool" without listing the 
 ## The check (run in this order)
 1. **Identify** the member and read `wiki/preferences/<name>.md` and `wiki/concepts/tools-and-access.md`.
 2. **Connectors**: for each tool of their role, report connected (proven by a call) · available but not connected · no connector (next rung). Push for each missing one with its reason (`references/connector-pitch.md`). Respect a dated refusal; re-propose a critical one at most once every 7 days.
-3. **Plugins**: Totaal (the only external plugin) and every company plugin listed in the member's `plugins:` are installed **and enabled**, at the target version (company plugins: the version on `main`; Totaal: the version the lead installed). If their personal build is behind, build it with `--from-prefs` and present it. Third-party plugins that duplicate what the company plugins do are listed as candidates to remove. If the wiki's plugin source changed since their last adopted build, propose the new package.
+3. **Plugins**: Totaal (the only external plugin) and every company plugin listed in the member's `plugins:` are installed **and enabled**, at the target version (company plugins: the version on `main`; Totaal: the version the lead installed). If their personal build is behind, build it (**Build plugins** in `wiki/procedures.md`) and present it. Third-party plugins that duplicate what the company plugins do are listed as candidates to remove. If the wiki's plugin source changed since their last adopted build, propose the new package.
 4. **Scheduled tasks**: list them (the session's scheduling tools, through ToolSearch). Each must:
    - hold a **pointer** to its trunk in `wiki/routines/`, not a copy of the procedure;
    - run in the **cloud** unless it needs the browser or local files;
@@ -28,7 +28,7 @@ Never write "impossible", "no access" or "there is no tool" without listing the 
 6. **Report** in one table: item · state · the one action to fix it. Store each answer in the preferences page (`## Proposals already answered`) so nothing is asked twice.
 
 ## When something blocks
-Find the symptom in `team-setup/references/install-blockers.md` (plan, admin rights, IT consent, GitHub invitation, approvals, network allowlist, browser availability) and give the fix in plain words. `python3 ${CLAUDE_PLUGIN_ROOT}/skills/team-setup/scripts/preflight.py --clone <clone>` checks the technical part.
+Find the symptom in `team-setup/references/install-blockers.md` (plan, admin rights, IT consent, GitHub invitation, approvals, network allowlist, browser availability) and give the fix in plain words. The checks of `team-setup/references/preflight.md` cover the technical part.
 
 ## Rules
 - Propose, never apply unasked: installing, connecting and scheduling need the member's yes.

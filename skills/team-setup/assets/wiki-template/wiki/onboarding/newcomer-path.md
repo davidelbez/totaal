@@ -1,11 +1,11 @@
----
+```yaml
 type: concept
 slug: newcomer-path
 title: "Newcomer path — 30 days"
 status: active
 last_updated: {{DATE}}
 linked_pages: [onboarding, first-week-quests, who-is-who]
----
+```
 
 # Newcomer path — 30 days
 

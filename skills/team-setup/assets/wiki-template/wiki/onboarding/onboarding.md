@@ -1,11 +1,11 @@
----
+```yaml
 type: concept
 slug: onboarding
 title: "Onboarding — how a newcomer becomes autonomous at {{ORG}}"
 status: active
 last_updated: {{DATE}}
 linked_pages: [newcomer-path, who-is-who, glossary, first-week-quests, onboarding-gaps, tools-and-access]
----
+```
 
 # Onboarding at {{ORG}}
 

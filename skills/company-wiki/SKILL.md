@@ -5,13 +5,15 @@ description: Operates the company wiki that Claude maintains on GitHub — opens
 
 # Company wiki — read before acting, write before closing
 
-The wiki is the company's only reference memory. It compounds: every session that reads first and writes last makes the next one faster. `CLAUDE.md` at the repository root is the constitution; its first section is mandatory reading. Script usage and exit codes: `references/scripts.md`.
+The wiki is the company's only reference memory. It compounds: every session that reads first and writes last makes the next one faster. `CLAUDE.md` at the repository root is the constitution; its first section is mandatory reading. The mechanics are written step by step in `wiki/procedures.md`, inside the wiki: follow them with git and your file tools. A name in **bold** below is a procedure of that page.
+
+A wiki installed with Totaal 0.5 or earlier has a `scripts/` folder instead of that page, and `skills.list` instead of `skills.txt`. Its scripts belong to the company and keep working: use them as its `CLAUDE.md` says.
 
 ## 1. Open it (every session, step 0)
 - Cloud: attach the repository with push access (add_repo), clone it. Desktop: use the existing clone. Never read stale copies found in synced folders.
-- `sh scripts/wiki_start.sh <first-name> session <slug>` — the slug names the account or topic. Read the whole **CONTEXT** block: `hot.md`, unmerged work of colleagues, the account card and journal head.
-- Work only inside the printed `ROOT=`; commit only with `scripts/wiki_commit.sh`.
-- An account or topic appears mid-way → `sh scripts/wiki_context.sh <ROOT> <slug>`.
+- **Open the wiki** with the first name, `session` and a slug that names the account or topic. Read the whole context: `hot.md`, unmerged work of colleagues, the account card and journal head.
+- Work only in that folder and on that branch; save only with **Commit**.
+- An account or topic appears mid-way → **Read the context** for it.
 
 ## 2. Answer a question from it
 1. **Grep the index**, never read it whole: `grep -i "term\|synonym1\|synonym2" wiki/index.md`.
@@ -32,10 +34,10 @@ The wiki is the company's only reference memory. It compounds: every session tha
 ## 4. Close every task: the three writes
 Done = learned and written.
 1. A dated page (`notes/`, `concepts/` or `entities/`) — always.
-2. A rule in the domain skill if it will happen again: edit `wiki/skills/<slug>/SKILL.md`, one rule + `[[link]]`, then `append_log.py --action skill_update_needed`. Never bump a plugin version here.
+2. A rule in the domain skill if it will happen again: edit `wiki/skills/<slug>/SKILL.md`, one rule + `[[link]]`, then log `skill_update_needed`. Never bump a plugin version here.
 3. A journal line + `[[link]]` for the account concerned — never a copied KPI.
 Plus: a product fact → its line in `registers/product-feedback.md`. A wording correction → `registers/rejected-phrasings.md`. Nothing to write → say "nothing to write" explicitly.
-Then: `update_index.py` for each new or changed page · `append_log.py` (one title + link, ≤600 characters) · rewrite `hot.md` if the state changed · `wiki_commit.sh "<action>: <object>" "<body>" <files…>`.
+Then: **Update the index** for each new or changed page · **Log an entry** (one title + link, ≤600 characters) · rewrite `hot.md` if the state changed · **Commit** (`<action>: <object>`, body, named files).
 
 ## 5. Conventions that break things when ignored
 - Frontmatter values starting with `{` are double-quoted. Anchors (`{DRIVE}`, `{ROOT}`) are text, never link targets.
@@ -47,10 +49,10 @@ Then: `update_index.py` for each new or changed page · `append_log.py` (one tit
 
 ## 6. Git
 - **Team mode**: each run writes on its own branch (`run/…` or `session/…`) in its own working tree and pushes it; only the daily arbitration pushes `main`. Need a colleague's work of today? `git show origin/<their-branch>:<path>`.
-- **Simple mode**: commits go to `main`; the commit script rebases first.
+- **Simple mode**: commits go to `main`; rebase before pushing.
 - A conflict is reconciled by meaning — read both, understand both intents, merge. Never `--theirs`/`--ours` blindly, never force-push.
 - A "command failed" from a remote shell or connector does not prove failure: check the state before re-running, or you double the write.
 
 ## 7. Health
-- `python3 scripts/lint_wiki.py --path <ROOT>`: fix every BLOCK. A lint that did not run, or ran without PyYAML, is reported as such — never as "0 block".
+- **Lint**: fix every block. A lint that did not run, or read only part of the pages, is reported as such — never as "0 block".
 - A zero must be proven: "scanned, 0 signal" is written; a silent account is re-swept, not assumed calm.

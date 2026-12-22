@@ -1,6 +1,6 @@
 # Optional security: only admins can change main
 
-**Recommended, not required.** By default the scripts already enforce a convention: in team mode, `wiki_commit.sh` refuses to write on `main`, and only the daily arbitration merges. The convention protects against mistakes, not against someone (or something) that ignores it. This option makes GitHub itself enforce it:
+**Recommended, not required.** By default there is already a convention: in team mode, Claude never writes on `main`, and only the daily arbitration merges. The convention protects against mistakes, not against someone (or something) that ignores it. This option makes GitHub itself enforce it:
 - each member can push **only to their own branches** (`run/…`, `session/…`);
 - **only admins** can update `main`, which in practice means the daily arbitration running under an admin's account;
 - nobody can force-push or delete `main`.
@@ -38,6 +38,6 @@ JSON
 (`actor_id: 5` is the built-in repository admin role.)
 
 ## Check it works
-- As a member (Write role): `git push origin HEAD:main` must be refused; `wiki_commit.sh` on their session branch must succeed.
+- As a member (Write role): `git push origin HEAD:main` must be refused; a push of their session branch must succeed.
 - The next daily arbitration must push `main`. If it is refused, its owner is not an admin: fix the role, or move the arbitration to an admin's account.
 - Write the setting and the date in `wiki/concepts/tools-and-access.md` ("main protected: yes, ruleset protect-main").

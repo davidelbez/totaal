@@ -5,7 +5,7 @@ description: What Claude takes off each role's plate across the whole team, and 
 
 # Role packs — every job in the team
 
-Totaal is for the whole company, not only developers. Nobody needs to know git, scripts or the wiki's structure: people talk to Claude, Claude reads and writes the wiki, runs the routines and uses the tools. This skill turns that into concrete help per role. Full packs: `references/roles.md`.
+Totaal is for the whole company, not only developers. Nobody needs to know git or the wiki's structure: people talk to Claude, Claude reads and writes the wiki, runs the routines and uses the tools. This skill turns that into concrete help per role. Full packs: `references/roles.md`.
 
 ## Use it at setup (`team-setup`, phase 5)
 1. Map each team member to one or two roles; this gives the role → plugins matrix.

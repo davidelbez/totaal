@@ -1,11 +1,11 @@
----
+```yaml
 type: note
 slug: onboarding-gaps
 title: "Onboarding gaps — what the wiki could not answer"
 status: active
 last_updated: {{DATE}}
 linked_pages: [onboarding]
----
+```
 
 # Onboarding gaps
 

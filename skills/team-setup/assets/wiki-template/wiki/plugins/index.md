@@ -5,7 +5,7 @@
 ## Plugin map
 | Plugin | Area | Skills | Roles | Required connectors |
 |---|---|---|---|---|
-| {{ORG_SLUG}}-core | Shared base: company context, hard rules, tools, writing style | see skills.list | everyone | — |
+| {{ORG_SLUG}}-core | Shared base: company context, hard rules, tools, writing style | see skills.txt | everyone | — |
 
 ## Role → plugins (defaults copied into each preferences page)
 | Role | Plugins |

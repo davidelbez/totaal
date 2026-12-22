@@ -1,10 +1,10 @@
----
+```yaml
 type: concept
 slug: tools-and-access
 title: "Tools and access"
 status: draft
 last_updated: {{DATE}}
----
+```
 
 # Tools and access
 

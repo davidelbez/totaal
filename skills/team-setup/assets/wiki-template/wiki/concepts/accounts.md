@@ -1,10 +1,10 @@
----
+```yaml
 type: concept
 slug: accounts
 title: "Accounts — clients, prospects, partners"
 status: active
 last_updated: {{DATE}}
----
+```
 
 # Accounts
 

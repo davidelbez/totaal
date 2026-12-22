@@ -40,14 +40,14 @@ Execute `wiki/routines/tuning.md`. The essentials it encodes:
 2. That page linked from its domain summary's "What we know".
 3. One line in the skill: one rule + `[[link]]`, with a dated marker comment in the body (e.g. `<!-- PATCH-<topic>-<date> -->`), never in the frontmatter.
 4. A log entry: title + link, ≤600 characters.
-`scripts/check_short_format.py` (run by `wiki_commit.sh`) blocks the commit otherwise.
+Before committing, follow **Check a skill patch** in `wiki/procedures.md`.
 
 ## Shipping
 - Sessions and routines never bump versions; they log `skill_update_needed`.
 - Versions are bumped once a day, on `main` only: by the evening tuning in simple mode, by the daily arbitration in team mode (right after it merges the day's branches, so every patch of the day is in). Each employee receives their personal build through **their own morning routine** (step 7), which builds it from `main` and presents the files in the report.
 - New version = highest version seen for that plugin on `main` and on every `origin/run/*` and `origin/session/*` branch, + 1. One number always means one content.
-- Never package from a stale base (`BASE STALE`).
-- Any session may build a personal version at any time (`build_plugins.py --from-prefs <name>`): it packages the current version on `main` for that person, without bumping. Present the `.plugin` files themselves — never "remember to reinstall".
+- Never package from a stale base (the branch misses commits of `main`).
+- Any session may build a personal version at any time (**Build plugins** in `wiki/procedures.md`): it packages the current version on `main` for that person, without bumping. Present the `.plugin` files themselves — never "remember to reinstall".
 - A member's plugin is derived from the reference plugin plus their preferences (skills removed); hand edits to an installed plugin are forbidden.
 
 ## Routines (the routine half)

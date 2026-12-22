@@ -1,7 +1,7 @@
----
+```yaml
 name: {{ORG_SLUG}}-context
 description: {{ORG}} in one minute — what we sell and to whom, proof points, customer-facing names, hard rules, our tools and where things live. Load before any customer-facing output, any answer about the company, and on "who are we", "how do we present ourselves", "what can I say to a client".
----
+```
 
 # {{ORG}} context
 

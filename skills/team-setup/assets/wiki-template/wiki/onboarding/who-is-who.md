@@ -1,10 +1,10 @@
----
+```yaml
 type: concept
 slug: who-is-who
 title: "Who is who"
 status: active
 last_updated: {{DATE}}
----
+```
 
 # Who is who
 

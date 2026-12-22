@@ -15,15 +15,15 @@ Doctrine that shapes every step:
 Track the phases with a task list. Ask questions with AskUserQuestion, at most 4 at a time, only where the answer changes what you build.
 
 ## Phase 0 — Clear the blockers first (5 minutes)
-Most failed installations stop on access, not on Claude. Before the interview, check with the lead the "Before starting" rows of `references/install-blockers.md`: every member's Claude plan allows plugins and scheduled tasks; who can install plugins and enable connectors in the Claude organisation; tools that need IT approval; a GitHub account for everyone; whether client knowledge may be stored on GitHub. A "no" on the last one stops the installation until it is settled. After the repository is cloned (phase 3), `setup_company.py` runs `preflight.py` and stops on anything that would block. When something fails later, find the symptom in `references/install-blockers.md` and give the fix in plain words.
+Most failed installations stop on access, not on Claude. Before the interview, check with the lead the "Before starting" rows of `references/install-blockers.md`: every member's Claude plan allows plugins and scheduled tasks; who can install plugins and enable connectors in the Claude organisation; tools that need IT approval; a GitHub account for everyone; whether client knowledge may be stored on GitHub. A "no" on the last one stops the installation until it is settled. After the repository is cloned (phase 3), go through `references/preflight.md` and stop on anything that would block. When something fails later, find the symptom in `references/install-blockers.md` and give the fix in plain words.
 
 ## Phase 1 — Interview (10 minutes)
 Ask, skipping what the lead already said (the method serves every role, so ask about the whole team, not only the technical side):
 1. Company name, what it sells, to whom (one sentence each).
 2. Team: names, roles, who leads what. Size decides the mode: up to ~5 members → **simple** (people and routines commit on `main`, rebasing first; weekly hygiene); more → **team** (branch per run, daily arbitration). Recommend, then confirm. Also ask who owns the single-owner modules (deals, shared systems) and write them in `wiki/routines/morning.md`.
-3. Working language of the team and of clients. If it is not English, translate the text of the template pages into it at phase 4, but keep file names and frontmatter keys as they are, because the scripts rely on them.
+3. Working language of the team and of clients. If it is not English, translate the text of the template pages into it at phase 4, but keep file names and frontmatter keys as they are, because the procedures rely on them.
 4. Tools by category: email, calendar, chat, CRM, task tracker, meeting recorder, ticketing, shared drive, BI or product analytics, any other system of record. See `references/interview.md` for the full question set.
-5. **Which base plugins to install.** Load `plugin-factory` and `role-packs`; show the catalogue (`python3 ${CLAUDE_PLUGIN_ROOT}/skills/plugin-factory/scripts/install_base_plugins.py --list`). Ask which functions exist in the team, which work comes back every week and which hurts most; propose the areas and the role → plugins matrix; confirm.
+5. **Which base plugins to install.** Load `plugin-factory` and `role-packs`; show the catalogue. Ask which functions exist in the team, which work comes back every week and which hurts most; propose the areas and the role → plugins matrix; confirm.
 6. **Say it plainly**: "These base plugins are a starting point. They will change as your team uses them: every correction, every new habit, every recurring task becomes a rule or a new skill, and everyone receives the updated plugins in their morning report."
 
 ## Phase 2 — Connect the tools (the push)
@@ -37,17 +37,15 @@ Never write "impossible" for a tool without listing the rungs tried.
 ## Phase 3 — Create the wiki repository (cloud)
 1. Ask the lead to create an **empty private GitHub repository** (or create it with `gh repo create` if the CLI is authenticated). Name suggestion: `<company>-wiki`.
 2. Attach it with push access (add_repo, access push) and clone it into the working directory. If access is refused, relay the tool's exact reason and the remedy it names.
-3. Install everything in one command (wiki, chosen base plugins, role matrix, the lead's preferences page and first personal build):
-   `python3 ${CLAUDE_PLUGIN_ROOT}/skills/team-setup/scripts/setup_company.py --target <clone> --org "<Company>" --repo <owner/name> --mode <team|simple> --areas <a,b,c> --matrix '<{"Role": ["area"]}>' --lead <first-name> --lead-role <Role> --tools '<json of category → tool>'`
-   It stops at the first error with a plain message and is safe to re-run. If `${CLAUDE_PLUGIN_ROOT}` is not set, locate the plugin folder with `find / -path "*totaal/skills/team-setup" -type d 2>/dev/null | head -1`. (Step by step instead: `init_wiki.py`, then `plugin-factory/scripts/install_base_plugins.py`, then `scripts/sync_plugin_skills.py`.)
+3. Install everything by following `references/install-wiki.md`: the wiki, the chosen base plugins, the role matrix, the lead's preferences page and first personal build. It stops at the first problem with a plain message and is safe to repeat.
 4. The bootstrap commit is made directly on `main` (the only exception besides the daily arbitration): `git add -A && git commit -m "bootstrap: Totaal" && git push -u origin main`.
 5. Present the lead's personal `.plugin` files and ask them to install and enable each one.
 6. **GitHub seats**: every member needs a GitHub account added to this private repository with write access (the lead adds them; say it in one plain sentence). They connect GitHub once in Claude and never use it directly.
 7. **Optional security (team mode)**: propose that GitHub itself guarantees only admins can change `main` (members push only to their branches). Recommended above ~10 people or with sensitive client knowledge; not required. Needs a paid GitHub plan for a private repository. Steps and checks: `references/protect-main.md`.
-8. From now on, every write goes through `scripts/wiki_start.sh` and `scripts/wiki_commit.sh` (load the `company-wiki` skill).
+8. From now on, every write goes through **Open the wiki** and **Commit** in `wiki/procedures.md` (load the `company-wiki` skill).
 
 ## Phase 4 — Seed the knowledge
-Open a session (`wiki_start.sh <lead> session setup`) and fill, from connected sources first and questions second:
+Open a session (`<lead>`, `session`, `setup`) and fill, from connected sources first and questions second:
 - `concepts/how-we-work.md` — offer, clients, lifecycle, rituals, where things live.
 - `concepts/hard-rules.md` — ask explicitly: customer-facing names, figures that may be quoted, security, client-writing rules. These rules protect the company; never guess them.
 - `onboarding/who-is-who.md` and one page per member in `entities/team/`.
@@ -59,9 +57,9 @@ Open a session (`wiki_start.sh <lead> session setup`) and fill, from connected s
 Commit with the three writes. Rewrite `hot.md`.
 
 ## Phase 5 — Make the base plugins yours
-The base plugins chosen in phase 1 are installed (phase 3); the core plugin (`<org>-core`, with the company-context skill) is always there. Another area later: `python3 ${CLAUDE_PLUGIN_ROOT}/skills/plugin-factory/scripts/install_base_plugins.py --root <ROOT> --areas <x> --matrix '<{"Role": ["x"]}>'`.
+The base plugins chosen in phase 1 are installed (phase 3); the core plugin (`<org>-core`, with the company-context skill) is always there. Another area later: `plugin-factory/references/install-base-plugins.md`, for that area only.
 1. Adapt the starters to the company: for each installed skill, ask for one real past example (a sent proposal, a monthly report) and fold what it shows into the skill — names, structure, tone. Leave the rest to use: the tuning reshapes them.
-2. Add any company-specific plugin the business needs beyond the catalogue (`plugin-factory`, mode 1), then `python3 scripts/sync_plugin_skills.py`, commit.
+2. Add any company-specific plugin the business needs beyond the catalogue (`plugin-factory`, mode 1), then commit.
 
 ## Phase 6 — Schedule the routines (cloud)
 Create scheduled tasks with the session's scheduling tool (load it through ToolSearch; never the local cron tools). Each prompt is a **pointer** — templates in `references/scheduled-prompts.md`. Default plan, spaced at least 15 minutes apart:
@@ -73,11 +71,11 @@ Create scheduled tasks with the session's scheduling tool (load it through ToolS
 Steps that need a browser (tools with no connector) go in a separate task tied to the owner's computer, never in the cloud tasks. Tell the lead which approval setting each task got. A task whose runs ask for approval will stall unattended: propose switching it to automatic approval in its settings if the organisation allows it; otherwise say which phases will be skipped. Order: the arbitration first, then the morning routines, at least 15 minutes apart, in the team's time zone (`CRON_TZ=<zone>`).
 
 ## Phase 7 — Onboard every current member
-Load `onboarding` and run its **system half** for each member present (GitHub seat first): preferences page with `plugins:` from the role matrix, their personal build (`python3 scripts/build_plugins.py --out <dir> --from-prefs <name>`) presented to install, plugins enabled, connectors, morning routine. For absent members, prepare it and leave the "start my onboarding" instruction in their page.
+Load `onboarding` and run its **system half** for each member present (GitHub seat first): preferences page with `plugins:` from the role matrix, their personal build (**Build plugins** in `wiki/procedures.md`) presented to install, plugins enabled, connectors, morning routine. For absent members, prepare it and leave the "start my onboarding" instruction in their page.
 
 ## Phase 8 — Verify and hand over
 - Team mode: run the arbitration once now (load `arbitration`), so the setup branch lands on `main` before anyone is onboarded.
-- `python3 scripts/lint_wiki.py --path <ROOT>`: 0 block (and PyYAML present).
+- **Lint** (`wiki/procedures.md`): 0 block, with the number of pages read.
 - Each scheduled task exists, holds a pointer prompt, and its first run is dated.
 - Every tool of `tools-and-access` has a rung and a status.
 - Report to the lead in 10 lines: what runs when, what is connected and what is not (with the one action to fix it), what to fill this week, and the sentence to give each newcomer: "ask Claude: start my onboarding".

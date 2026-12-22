@@ -1,4 +1,4 @@
----
+```yaml
 type: source
 slug: YYYY-MM-DD-<slug>
 title: "<What it was>"
@@ -7,7 +7,7 @@ source_type: call | mail | transcript | document
 source_path: "{DRIVE}/Accounts/<Account>/..."
 participants: []
 linked_pages: []
----
+```
 
 ## In one line
 ## Key facts

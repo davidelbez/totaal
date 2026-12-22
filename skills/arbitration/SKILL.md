@@ -31,8 +31,8 @@ Execute `wiki/routines/arbitration.md` (the trunk). This skill holds the judgeme
 - If the repository uses the optional `protect-main` ruleset, the arbitration must run under an admin's account (the bypass list). A refused push of `main` means its owner lost the admin role: report it at the top of the digest, never work around it. → `team-setup/references/protect-main.md`
 
 ## Health
-- Lint once at the end. A green lint is checked too: confirm it actually ran with its dependencies.
-- Before merging: `rotate_log.py` (every run, idempotent). After merging: bump the plugins whose skills changed today (highest version seen + 1) and prove each packages — this is the one daily bump in team mode. After pushing: delete merged branches, `sh scripts/wiki_worktree_gc.sh --apply`.
+- Lint once at the end. A green lint is checked too: confirm how many pages were really read.
+- The mechanics are in `wiki/procedures.md`. Before merging: **Rotate the log** (every run). After merging: bump the plugins whose skills changed today (highest version seen + 1) and prove each packages — this is the one daily bump in team mode. After pushing: delete merged branches, **Clean up working trees**.
 
 ## Digest (`wiki/reports/digests/YYYY-MM-DD.md`)
 - Who contributed what · what went where · open disputes · lint state · points needing a human fact or an owner.

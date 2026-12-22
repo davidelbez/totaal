@@ -10,7 +10,7 @@ A skill is a set of instructions Claude loads when a task matches its descriptio
 ## 1. Before creating: does it already exist?
 Search three places with the subject and two synonyms:
 1. installed skills (the session's skill list);
-2. `wiki/skills/` and every `wiki/plugins/*/skills.list` (skills not yet installed);
+2. `wiki/skills/` and every `wiki/plugins/*/skills.txt` (skills not yet installed);
 3. the wiki itself — the know-how often exists without a skill.
 Outcome: full overlap → modify the existing skill · partial → narrow the scope and add "complementary to X" · dependency → name the neighbour. Tell the person in two lines and write a dated note of the check.
 
@@ -18,11 +18,11 @@ Outcome: full overlap → modify the existing skill · partial → narrow the sc
 Collect real examples (a good past output, the sources used, the corrections people made) before writing. A skill written before the material is a nice template with thin content.
 
 ## 3. Write it
-Location: `wiki/skills/<slug>/SKILL.md`, optional `references/` (templates, queries, recipes, identifiers), `scripts/`, `assets/`. `name` = folder name, kebab-case.
+Location: `wiki/skills/<slug>/SKILL.md`, optional `references/` (templates, queries, recipes, identifiers), `assets/`. `name` = folder name, kebab-case.
 
 **Description** (frontmatter):
 - Hard limit 1024 characters — a single skill over it makes the whole plugin fail to install. Target under 500; above 900 is tight.
-- Draft it in a separate file, count it with a script (`python3 -c "print(len(open('d.txt').read()))"`), write it only when green, count again after.
+- Draft it in a separate file, count its characters with a tool rather than by eye (`wc -m`), write it only when it fits, count again after.
 - At most three sentences: what it does and for whom · when to trigger (verbs, quoted phrases people say) · optionally when not to, and which neighbour to use.
 - No `<` character anywhere in the frontmatter. No uncited numbers. Never drop a trigger word to save space; cut examples and rephrasings first.
 
@@ -35,10 +35,10 @@ Location: `wiki/skills/<slug>/SKILL.md`, optional `references/` (templates, quer
 - Stories, measurements, verbatims and decision history go to a dated wiki page, never into the skill.
 
 ## 4. Register and place it
-1. Ask `plugin-factory` which plugin it belongs to (the area whose people trigger it, or core if several areas use it); add the slug to exactly that `wiki/plugins/<plugin>/skills.list`.
+1. Ask `plugin-factory` which plugin it belongs to (the area whose people trigger it, or core if several areas use it); add the slug to exactly that `wiki/plugins/<plugin>/skills.txt`.
 2. Add a row to `wiki/skills/index.md`: slug · what it does · plugin · roles · trigger phrases · owner · date.
-3. `python3 scripts/sync_plugin_skills.py`, then `append_log.py --action skill_update_needed --title "new skill <slug> → [[page]]"`.
-4. Commit with `wiki_commit.sh`. Do not bump or package: the evening tuning ships it tonight in everyone's personal build. Until then it can be used by reading `wiki/skills/<slug>/SKILL.md`.
+3. Log `skill_update_needed | new skill <slug> → [[page]]` (**Log an entry** in `wiki/procedures.md`).
+4. Commit (**Commit**, same page). Do not bump or package: the evening tuning ships it tonight in everyone's personal build. Until then it can be used by reading `wiki/skills/<slug>/SKILL.md`.
 
 ## 5. Test when the output can be checked
 Write two or three realistic prompts and compare a run with and without the skill. Keep the prompts in `references/tests.md`.

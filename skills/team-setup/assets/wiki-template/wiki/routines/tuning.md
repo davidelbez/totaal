@@ -1,10 +1,10 @@
----
+```yaml
 type: routine
 slug: tuning
 title: "Evening tuning — the trunk"
 status: active
 last_updated: {{DATE}}
----
+```
 
 # Evening tuning — the trunk
 
@@ -27,12 +27,12 @@ Classes:
 - **Minor** (example, word, trigger, tool, typo, shorter description keeping every trigger) → apply.
 - **Catch-up / meta** (propagating a decision already taken and documented — cite it; fixing the tuning machinery itself) → apply, even unattended.
 - **Structural** (changed decision rule, rewritten section, scope change, split/merge, removed trigger, new always/never) → into the report with the raw diff, and into `registers/structural-debt.md`.
-Each patch = the four boxes: (1) story in a dated page; (2) that page linked from the domain summary's "What we know"; (3) one line in the skill = one rule + `[[link]]`; (4) a log entry ≤600 characters. `scripts/check_short_format.py` blocks the commit otherwise.
+Each patch = the four boxes: (1) story in a dated page; (2) that page linked from the domain summary's "What we know"; (3) one line in the skill = one rule + `[[link]]`; (4) a log entry ≤600 characters. **Check a skill patch** ([[procedures]]) before every commit.
 
 ## Step 3 — Package
-- **Simple mode** (everything is on `main`): for each company plugin whose skills changed, bump to the highest version seen + 1 (`build_plugins.py --set-version <p>=<v>`), commit the bump, then build each changed plugin once into a scratch folder to prove it packages (the script deletes a bad package).
+- **Simple mode** (everything is on `main`): for each company plugin whose skills changed, bump to the highest version seen + 1 (**Bump a plugin version** in [[procedures]]), commit the bump, then build each changed plugin once in a scratch folder to prove it packages (delete a bad package).
 - **Team mode**: the day's patches are still on their branches, so do not bump here. List the changed plugins in the report; the daily arbitration bumps them after it merges.
-- Never package from a stale base (`BASE STALE`).
+- Never package from a stale base (see **Open the wiki**).
 - Delivery to each employee is not done here: their own morning routine builds their personal version from `main` and presents it (morning step 7). One number always means one content.
 
 ## Step 4 — Routines

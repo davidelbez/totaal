@@ -10,7 +10,7 @@ For companies under 100 people, and for every job in them. Each benefit names th
 | Plugins that become yours through use | Base plugins are starting points. Every correction becomes a rule, and every recurring task without a skill becomes a new one. Each employee receives the updated build in their morning report. |
 | Each employee gets exactly what their job needs | A personal build per person: the plugins of their role, minus the skills they refused, plus their settings. It is derived automatically from their preferences page, so nobody hand-edits a plugin and nothing gets lost. |
 | Everyone benefits from everyone's improvements | A skill improved for one person is proposed to everyone concerned. Adoption is tracked per employee, from the build they actually installed. |
-| Every role gets value, not only developers | People talk to Claude in plain language. Claude handles git, scripts, builds and routines. Each person connects GitHub once on day 1; after that, Claude does everything. |
+| Every role gets value, not only developers | People talk to Claude in plain language. Claude handles git, builds and routines. Each person connects GitHub once on day 1; after that, Claude does everything. |
 | Everyone works from the same memory | Sales, support and finance read and write the same account journals, so a client never has to repeat themselves. |
 
 ## 1. Newcomers become autonomous in days

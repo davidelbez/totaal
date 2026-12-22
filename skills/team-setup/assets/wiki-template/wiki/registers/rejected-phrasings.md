@@ -1,10 +1,10 @@
----
+```yaml
 type: note
 slug: rejected-phrasings
 title: "Rejected phrasings"
 status: active
 last_updated: {{DATE}}
----
+```
 
 # Rejected phrasings
 
