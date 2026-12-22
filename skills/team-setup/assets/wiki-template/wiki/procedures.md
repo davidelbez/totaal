@@ -103,12 +103,13 @@ For every action done without a member's prior approval, one line at the end of 
 
 ## Record feedback on an action
 When a member approves or corrects a logged action (in a session, or in the "Done alone by Claude" block of their report), replace the `feedback: —` of that line by `feedback: <ok | to-correct | not-alone> · <member> · <date> · <their words, short>`.
+- An action prepared for approval (level 1 or 3) gets its line when the member answers, with its feedback at once: approved as it was → `ok`; approved after a change → `to-correct`; refused as wrong → `not-alone`. "Later" and "Not interested" write nothing. That is how a type earns the next level.
 - `to-correct` → the correction also becomes a rule in the domain skill, when it will come back.
 - `not-alone` → set the type back to level 1 (Propose) in the register at once, with a row in its history.
 
 ## Review autonomy
 At each tuning. For each type that has lines in the journals of the last two months:
-1. Take its last 5 actions. 5 with feedback, at least 4 `ok`, no `not-alone`, and the actions are internal and reversible → from level 1 to 2. Never above `ceiling`, never a line a member lowered, never a level 3 or 4, never a send outside.
+1. Take its last 5 actions. 5 with feedback, at least 4 `ok`, no `not-alone`, and the actions are internal and reversible → from level 1 to 2. Never above `ceiling`, never a line a member lowered, never a level 3 or 4, never a send outside. Such a type meeting the same count → propose opening it, once, under "Only you".
 2. Three `to-correct` in the last 5, or an incident the action caused → back to level 1.
 3. An `unlisted:` type seen twice → create its line at level 2 if every action was internal and reversible; otherwise at level 1 with `ceiling: 1`.
 4. Write each change in the register and in its history (date, type, before → after, "tuning", the journal lines). Report: one line per type changed, and the count of actions still without feedback.
