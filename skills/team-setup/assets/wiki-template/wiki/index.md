@@ -1,7 +1,7 @@
 # Index
 
 > **Grep this file, never read it whole.** `grep -i "<term>\|<synonym>" wiki/index.md`, then read the matching section, then 3–5 pages in full. Zero results is not an answer: rephrase.
-> Updated by `scripts/update_index.py`.
+> Kept up to date by Claude: see **Update the index** in [Procedures](procedures.md).
 
 ## By domain
 - [Onboarding](onboarding/onboarding.md) — how a newcomer becomes autonomous
@@ -10,6 +10,7 @@
 - [Tools and access](concepts/tools-and-access.md) — every tool, its connector, who grants access
 - [Accounts](concepts/accounts.md) — clients, prospects, partners
 - [Wiki and skills](concepts/wiki-and-skills.md) — how this system works and improves
+- [Procedures](procedures.md) — how Claude opens, commits, checks and builds
 
 ## Onboarding
 - [Newcomer path](onboarding/newcomer-path.md) — 30 days, checkbox by checkbox

@@ -8,7 +8,7 @@ description: Runs or sets up a member's morning routine — sweeps mail, calenda
 What runs is the **trunk** in the wiki: `wiki/routines/morning.md`. It is canonical once installed, and the company adapts it there. This skill explains how to run it well, how to set it up, and how to apply the replies. Never copy the trunk into a scheduled prompt.
 
 ## Run it (interactive or scheduled)
-1. Open the wiki: `sh scripts/wiki_start.sh <name> routine`; read the CONTEXT block.
+1. Open the wiki: follow **Open the wiki** in `wiki/procedures.md` (`<name>`, `routine`), including the context it lists.
 2. Read `wiki/routines/morning.md` and `wiki/preferences/<name>.md`. Every module runs unless the preferences page refuses it with a date and a reason. Single-owner modules run only for their owner.
 3. Execute the phases in order. Gather independent sources in parallel with sub-agents in one message; each brief carries the rules it needs and the full paths, because sub-agents do not read the trunk.
 4. Unattended: never stop on a question. Take the most reasonable reading, write which one, and put the decision in the report.

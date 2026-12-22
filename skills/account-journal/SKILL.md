@@ -12,7 +12,7 @@ Every account lives in `wiki/entities/accounts/<status>/<slug>/` from its first 
   `- **YYYY-MM-DD [call|mail|meeting|ticket|review]** — one sentence → [[detail-page]]. Source: <mail subject / transcript / tool>.`
 - **Never copy a KPI.** Give the headline and a link; numbers live in the detail page. Test: if this number changes tomorrow, does the line become false? Then it does not belong here.
 - Lines are never rewritten later. Lines from mail, calls or recordings cite their source.
-- Before writing, run `python3 scripts/journal_guard.py --journal <file> --line "<line>"`: exit 1 means the fact is already there; exit 2 means the line claims an absence the journal contradicts.
+- Before writing, follow **Check a journal line** in `wiki/procedures.md`: the fact may already be there, or the line may claim an absence the journal contradicts.
 - Do not log noise (acknowledgements, FYIs).
 - A "zero signal" sweep is one short line per account: mailbox, window, received and sent, "0 signal".
 

@@ -69,8 +69,9 @@ During setup, Claude runs a pre-flight check and stops on anything that would bl
 
 ## What Totaal runs, reads and sends
 Totaal is transparent by design, so you can check every point below in the source:
-- **It runs only bundled, readable scripts**, and only when Claude runs them during setup, onboarding or a routine. They are Python 3 (standard library, with optional PyYAML) and POSIX shell. They copy templates, edit Markdown files, run `git` against **your own** wiki repository (fetch, commit, push), and build `.plugin` zip files locally. There are no hooks, no bundled MCP servers, no package downloads and no compiled code.
-- **Its only network traffic is git**, to the wiki repository you created on GitHub. The scripts make no other HTTP calls, collect no telemetry and phone home to no one.
+- **It contains no program.** Totaal is made of written instructions and Markdown templates. Claude follows them with its own tools during setup, onboarding or a routine: it copies templates, edits Markdown files, runs `git` against **your own** wiki repository (fetch, commit, push), and builds `.plugin` zip files locally. There are no scripts, no hooks, no bundled MCP servers and no package downloads.
+- **Setup writes a `CLAUDE.md` in your wiki repository**, so that every Claude session opened there follows the company's rules. You can read and edit it.
+- **Its only network traffic is git**, to the wiki repository you created on GitHub. Totaal makes no other network calls, collects no telemetry and phones home to no one.
 - **It reads your tools only through the connectors you choose to connect**, with your own permissions. If no connector exists, Claude uses the browser when you allow it.
 - **It never sends, signs, pays or publishes on anyone's behalf** without that person's explicit go-ahead on the final version. It drafts, prepares and recommends.
 - **Your data stays yours.** Company knowledge lives in your private GitHub repository. Nothing is sent to the authors of Totaal. By rule, the wiki never stores personal data about colleagues, HR matters, health information, named evaluations or secret values.
@@ -113,7 +114,7 @@ Totaal is transparent by design, so you can check every point below in the sourc
 - The company memory is a private GitHub repository. It contains:
   - `CLAUDE.md`, the constitution;
   - `wiki/`, which holds onboarding, accounts, routines, registers, `skills/` (the single source of every company skill) and `plugins/` (the plugin map and the role-to-plugins matrix);
-  - `scripts/`, the mechanics in Python 3 and POSIX shell (plugin builds included).
+  - `wiki/procedures.md`, the mechanics written step by step (plugin builds included).
 - Two modes:
   - **simple**, for up to about 5 members: everything is committed on `main`, and a weekly hygiene run tidies up.
   - **team**, for more members: each person and routine works on its own branch, and a daily arbitration merges them by meaning.

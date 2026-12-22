@@ -9,8 +9,8 @@
 **0. Open the wiki, wherever you run.** The wiki is the GitHub repository `{{REPO}}`. In a cloud session, attach it with push access (`add_repo`), clone it, and work from the clone. On a desktop session, the same clone works. Never conclude that a tool is missing from one negative tool search: search again with the exact name. An empty `ls` in a sandbox proves nothing.
 
 **1. Read before acting (step 0).** Before you answer, produce or act on anything about {{ORG}}:
-- run `sh scripts/wiki_start.sh <your-first-name> session <slug>` (the slug names the account or topic) and **read the CONTEXT block**: `hot.md`, work on branches not yet merged, the head of the account card and journal;
-- a new account or topic shows up mid-way → `sh scripts/wiki_context.sh <ROOT> <account-slug>`;
+- follow **Open the wiki** in `wiki/procedures.md` (the slug names the account or topic): it ends with `hot.md`, the work on branches not yet merged, and the head of the account card and journal;
+- a new account or topic shows up mid-way → **Read the context** again for it;
 - a business question → **grep** `wiki/index.md` with the question's terms plus 2–3 synonyms, read only the matching section, then read 3–5 pages **in full**. Never read the whole index. Zero grep results is not an answer: rephrase, then read the plausible section;
 - before producing a deliverable: start from what already exists (other accounts, today's branches, shared drive).
 
@@ -28,7 +28,7 @@
 3. A line + `[[link]]` in the journal of the account concerned — never a copied KPI.
 A product fact (bug, friction, request, user feedback, analysis result) also gets its line in [[product-feedback]]. An empty result is said out loud ("nothing to write"). No knowledge document lives outside the wiki, whatever its format. Out of scope: personal data about colleagues, HR disputes, sensitive personal data, named performance evaluations, secret values (the wiki says where a key is stored, never its value). In doubt, don't write, and say so.
 
-**6. Writing to the wiki.** Edit only inside the `ROOT=` that `wiki_start.sh` returned. Commit with `sh scripts/wiki_commit.sh "action: object" "body" file1 file2…` (targeted add, never `-A`). {{MODE_RULE}} Skills: edit the flat `wiki/skills/<slug>/SKILL.md` only, then log `skill_update_needed`; never bump a plugin version in a session — the evening tuning does that.
+**6. Writing to the wiki.** Edit only in the folder and on the branch opened at step 0. Commit with **Commit** in `wiki/procedures.md` (named files only, never everything at once). {{MODE_RULE}} Skills: edit the flat `wiki/skills/<slug>/SKILL.md` only, then log `skill_update_needed`; never bump a plugin version in a session — the evening tuning does that.
 
 **7. The tool ladder.** To reach any system, go down this ladder and stop at the first rung that works:
 1. a **connector** (MCP) — search for it (ToolSearch, then the connector registry) before anything else; if one exists but is not connected, ask the person to connect it;
@@ -56,7 +56,7 @@ Start from the domain summary page, never from the index.
 
 - **The wiki** = the GitHub repository `{{REPO}}`. Branch `main` is the shared truth of the company.
 - **Two modes.**
-  - *simple* (up to ~5 members): everyone — people and routines — commits on `main`; `wiki_commit.sh` rebases before pushing. A weekly hygiene run (lint, index, hot) replaces the daily arbitration.
+  - *simple* (up to ~5 members): everyone — people and routines — commits on `main`, rebasing before each push. A weekly hygiene run (lint, index, hot) replaces the daily arbitration.
   - *team* (more than ~5 members): each run or session writes on its own branch — `run/<member>/<date>` or `session/<member>/<date>-<slug>` — in its own working tree. **Nobody pushes to `main` except the daily arbitration**, which merges the branches by meaning. Consequence: what a run writes is visible to others after the next arbitration; a run that needs a colleague's work of the day reads `origin/run/<them>/<date>`.
 - **Optional protection** (team mode): a GitHub ruleset can make the rule physical — members push only to their branches, only admins (the arbitration) update `main`. Status is recorded in [[tools-and-access]].
 - **Conflicts** are reconciled by meaning: read both versions, understand the intent, merge. Never resolve line by line mechanically, never force-push.
@@ -67,7 +67,7 @@ Start from the domain summary page, never from the index.
 
 - `raw/manifest.md` — registry of sources: anchored path → wiki page that uses it → ingestion date. Sources themselves are immutable.
 - `wiki/` — pages Claude owns entirely.
-- `scripts/` — the mechanics (start, commit, context, index, log, lint, guards, plugin build).
+- `wiki/procedures.md` — the mechanics, step by step (open, commit, index, log, lint, checks, plugin build). Claude carries them out itself.
 - `CLAUDE.md` — this file. It evolves: every new convention that works is written here at once and logged as `schema-evolve`.
 
 ## Layout
@@ -76,6 +76,7 @@ Start from the domain summary page, never from the index.
 wiki/
 ├── hot.md               # ~500-word state of the company, rewritten (not appended) after each run
 ├── index.md             # catalogue by category — grep it, never read it whole
+├── procedures.md        # how Claude opens, commits, checks and builds, step by step
 ├── log.md               # newest first, one title + [[link]] per entry, ≤600 characters
 ├── onboarding/          # the newcomer path: who-is-who, glossary, 30-day path, quests
 ├── concepts/            # domain summary pages ("What we know") + durable concepts
@@ -94,7 +95,7 @@ wiki/
 ├── reports/             # lint reports, arbitration digests, weekly syntheses
 ├── templates/           # page templates
 ├── skills/              # single source of every company skill (one folder each) + index.md catalogue
-└── plugins/             # the company's plugins: core + areas; skills.list + manifest; skills/ is generated; index.md = map + role matrix
+└── plugins/             # the company's plugins: core + areas; skills.txt + manifest; index.md = map + role matrix
 ```
 
 ## Conventions
@@ -123,9 +124,9 @@ linked_pages: [other-slug]
 ## Invariants
 
 1. **People own the sources, Claude owns the wiki.**
-2. **`wiki_start.sh` before writing, `wiki_commit.sh` after.** Never edit a stale clone, never force-push. Two exceptions only: the bootstrap commit at installation, and the daily arbitration, which commits and pushes `main` with plain git as its trunk says.
-3. **Every operation logs** to `wiki/log.md` via `scripts/append_log.py --path <ROOT>`.
-4. **Every new or updated page touches the index** via `scripts/update_index.py`.
+2. **Open the wiki before writing, commit by the procedure after.** Never edit a stale clone, never force-push. Two exceptions only: the bootstrap commit at installation, and the daily arbitration, which commits and pushes `main` with plain git as its trunk says.
+3. **Every operation logs** to `wiki/log.md` (**Log an entry**).
+4. **Every new or updated page touches the index** (**Update the index**).
 5. **Cross-reference aggressively.** A call that names a person, an account and a concept updates all three pages in the same session. A person named in a journal gets the fact on their own page.
 6. **Cite back to sources.** Every claim traces to a file, a page in `sources/`, or a tool query.
 7. **Flag contradictions** in `## Disputes`.

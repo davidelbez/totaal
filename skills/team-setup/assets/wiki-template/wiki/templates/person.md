@@ -1,4 +1,4 @@
----
+```yaml
 type: person
 slug: <first-last>
 title: "<First Last>"
@@ -6,7 +6,7 @@ role:
 organisation: <account slug or the company>
 status: active
 last_updated: YYYY-MM-DD
----
+```
 
 # <First Last>
 

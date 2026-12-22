@@ -1,10 +1,10 @@
----
+```yaml
 type: concept
 slug: hard-rules
 title: "Hard rules — never broken"
 status: draft
 last_updated: {{DATE}}
----
+```
 
 # Hard rules
 

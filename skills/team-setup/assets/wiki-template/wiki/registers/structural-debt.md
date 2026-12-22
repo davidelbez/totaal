@@ -1,10 +1,10 @@
----
+```yaml
 type: note
 slug: structural-debt
 title: "Structural debt — skill changes waiting for a decision"
 status: active
 last_updated: {{DATE}}
----
+```
 
 # Structural debt
 

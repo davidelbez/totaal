@@ -1,10 +1,10 @@
----
+```yaml
 type: note
 slug: product-feedback
 title: "Product feedback register"
 status: active
 last_updated: {{DATE}}
----
+```
 
 # Product feedback
 

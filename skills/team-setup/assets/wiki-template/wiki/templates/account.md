@@ -1,4 +1,4 @@
----
+```yaml
 type: account
 slug: <slug>
 title: "<Account name>"
@@ -13,7 +13,7 @@ scanned_until: YYYY-MM-DD
 last_updated: YYYY-MM-DD
 sources: []
 linked_pages: []
----
+```
 
 # <Account name>
 

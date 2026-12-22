@@ -1,11 +1,11 @@
----
+```yaml
 type: concept
 slug: first-week-quests
 title: "First-week quests"
 status: active
 last_updated: {{DATE}}
 linked_pages: [onboarding, onboarding-gaps]
----
+```
 
 # First-week quests
 

@@ -11,7 +11,7 @@ Two halves, always run together:
 - **Joining the company**: people, accounts, rules, how we work, a first real deliverable in week 1.
 - **Joining the system**: Totaal enabled, their personal company plugins installed, connectors connected, wiki attached, preferences page, morning routine scheduled in the cloud.
 
-The wiki pages this skill drives: `onboarding/onboarding.md` (hub), `newcomer-path.md` (30-day checklist), `first-week-quests.md`, `onboarding-gaps.md`, `who-is-who.md`, `glossary.md`, and `routines/onboarding-checkins.md`. Open the wiki first with the `company-wiki` skill (`wiki_start.sh <name> session onboarding-<newcomer>`).
+The wiki pages this skill drives: `onboarding/onboarding.md` (hub), `newcomer-path.md` (30-day checklist), `first-week-quests.md`, `onboarding-gaps.md`, `who-is-who.md`, `glossary.md`, and `routines/onboarding-checkins.md`. Open the wiki first with the `company-wiki` skill (`<name>`, `session`, `onboarding-<newcomer>`).
 
 ## Mode A — Prepare an arrival (the manager, before day 1)
 Trigger: "prepare the arrival of <name>", "we hire <name> on <date>".
@@ -29,11 +29,11 @@ Trigger: "start my onboarding", "I'm new", "set me up".
 Go step by step; tick each box in the newcomer's page as it is proven, not as it is claimed.
 1. **Identify** the person (session email). Unknown or external → do not set anything up; say so.
 2. **Totaal**: installed **and enabled** (the only external plugin). If not, give the exact action.
-3. **GitHub**: the newcomer has a GitHub account, has **accepted** the invitation to the private wiki repository (the email from GitHub; invitations expire), and has the Write role. They connect GitHub once in Claude; after that they never use it directly. Once the repository is attached (step 5), run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/team-setup/scripts/preflight.py --clone <clone>`. Fix every FIX line with the newcomer, in plain words (`team-setup/references/install-blockers.md`).
+3. **GitHub**: the newcomer has a GitHub account, has **accepted** the invitation to the private wiki repository (the email from GitHub; invitations expire), and has the Write role. They connect GitHub once in Claude; after that they never use it directly. Once the repository is attached (step 5), go through `team-setup/references/preflight.md`. Fix every FIX line with the newcomer, in plain words (`team-setup/references/install-blockers.md`).
 4. **Connectors — the push.** For every tool of the role in `tools-and-access`: is the connector loaded (ToolSearch, then one read call to prove it)? If not, search the registry and show it with SuggestConnectors, with the one-line reason from `environment-check/references/connector-pitch.md`. Insist once per connector: a newcomer who connects their mail, calendar and CRM on day 1 gets a useful morning report on day 2; one who does not gets an empty one. Refusals are written with the date, never re-asked that week.
-5. **Wiki**: attach the repository with push access, clone, run `wiki_start.sh <name> session onboarding`, and show the newcomer what Claude just read (the state of the company, their accounts) in plain words.
+5. **Wiki**: attach the repository with push access, clone, open it (`<name>`, `session`, `onboarding`), and show the newcomer what Claude just read (the state of the company, their accounts) in plain words.
 6. **Preferences page**: create `wiki/preferences/<name>.md` from the template — `plugins:` from the role matrix (`wiki/plugins/index.md`), report format, language, morning time, modules refused (none by default).
-7. **Personal plugins**: `python3 scripts/build_plugins.py --out <dir> --from-prefs <name>`, present the `.plugin` files, and check each one is enabled once installed. Record the adopted build in the preferences page. Explain in one line that these plugins will change with their use: corrections become rules, and updates arrive in their morning report.
+7. **Personal plugins**: follow **Build plugins** in `wiki/procedures.md`, present the `.plugin` files, and check each one is enabled once installed. Record the adopted build in the preferences page. Explain in one line that these plugins will change with their use: corrections become rules, and updates arrive in their morning report.
 8. **Morning routine**: create the cloud scheduled task with the pointer prompt; space it from existing tasks (see `wiki/routines/routines-index.md`). Tuning task only if the role patches skills.
 9. **First question**: the newcomer asks the wiki one real question; answer with sources and the date of the newest one. Then show the 5 things Claude can take off their plate this week (role pack) and run the first one.
 10. Commit with the three writes; mark `setup_done: true` in the preferences page.

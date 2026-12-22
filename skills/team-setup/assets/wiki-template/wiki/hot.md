@@ -1,9 +1,9 @@
----
+```yaml
 type: hot
 slug: hot
 title: "Hot — state of {{ORG}}"
 updated: {{DATE}}
----
+```
 
 # Hot — state of {{ORG}}
 

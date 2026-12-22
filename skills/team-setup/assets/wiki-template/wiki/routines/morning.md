@@ -1,10 +1,10 @@
----
+```yaml
 type: routine
 slug: morning
 title: "Morning routine — the trunk"
 status: active
 last_updated: {{DATE}}
----
+```
 
 # Morning routine — the trunk
 
@@ -28,8 +28,8 @@ last_updated: {{DATE}}
 - **Run independent gathering in parallel** (sub-agents in one message). A sub-agent's brief carries the rules it needs and the full paths: sub-agents do not read this page.
 
 ## 1. Prepare
-1. Attach the wiki repository, clone it, run `sh scripts/wiki_start.sh <me> routine`. Work only in `ROOT`.
-2. Read the CONTEXT block and `wiki/preferences/<me>.md`.
+1. Attach the wiki repository, clone it, and follow **Open the wiki** in [[procedures]] as `<me>`, `routine`. Work only in that folder and branch.
+2. Read the context it lists and `wiki/preferences/<me>.md`.
 
 ## 2. Tasks (~~task tracker / ~~CRM)
 - Pull ALL my open tasks with pagination and a full count. Regenerate only my section of `wiki/entities/team/tasks.md` (created on first use, one `## <member>` section each) (verbatim titles, links, due dates). Never edit another member's section.
@@ -57,15 +57,15 @@ last_updated: {{DATE}}
 - Check that the instruments ran, not only what they say: when volume drops close to zero, every rate looks healthy.
 
 ## 7. Is my environment up to date?
-- **My personal plugins**: if `main` holds a newer version of any plugin in my `plugins:` than my last adopted build (preferences page), build only those — `python3 scripts/build_plugins.py --out <dir> --from-prefs <me> --plugins <the changed ones>` — and present the files at the top of the report with the one action: install, then check each is enabled. Record the build as adopted only once I confirm.
+- **My personal plugins**: if `main` holds a newer version of any plugin in my `plugins:` than my last adopted build (preferences page), build only those (**Build plugins** in [[procedures]]) and present the files at the top of the report with the one action: install, then check each is enabled. Record the build as adopted only once I confirm.
 - Compare installed plugins (and check they are **enabled**, not only installed), connectors and my scheduled tasks with the targets. **Propose** the changes, never apply them unasked. Missing connectors are proposed every time until connected or refused. A choice is stored in my preferences page so nothing is asked twice; a critical reminder at most once every 7 days.
 
 ## Before commit
 - Self-review against the known error classes above. Optionally hand the diff to a read-only verifier sub-agent.
-- `python3 scripts/journal_guard.py --journal <file> --line "<line>"` on every new journal line (exit 1 = already logged; exit 2 = asserts an absence that the journal contradicts).
-- `python3 scripts/expire_recos.py --path <ROOT>` (recommendations older than 14 days are archived, not counted as rejections).
+- **Check a journal line** ([[procedures]]) for every new journal line: already logged, or asserting an absence that the journal contradicts.
+- **Expire recommendations** ([[procedures]]) (recommendations older than 14 days are archived, not counted as rejections).
 - Update index, log (one entry listing every active phase and its result), rewrite `hot.md`.
-- `sh scripts/wiki_commit.sh "routine: morning <me> <date>" "<phases>" <files…>`.
+- **Commit** ([[procedures]]) with the message `routine: morning <me> <date>` and the phases as body.
 
 ## 8. The report (read-only, inline)
 Order:

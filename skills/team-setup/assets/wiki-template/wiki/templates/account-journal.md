@@ -1,10 +1,10 @@
----
+```yaml
 type: note
 slug: <slug>-journal
 title: "<Account> — journal"
 status: active
 last_updated: YYYY-MM-DD
----
+```
 
 # <Account> — journal
 

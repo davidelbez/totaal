@@ -1,10 +1,10 @@
----
+```yaml
 type: concept
 slug: routines-index
 title: "Routines index — what runs when"
 status: active
 last_updated: {{DATE}}
----
+```
 
 # Routines index
 

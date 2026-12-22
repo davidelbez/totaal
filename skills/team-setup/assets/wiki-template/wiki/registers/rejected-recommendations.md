@@ -1,10 +1,10 @@
----
+```yaml
 type: note
 slug: rejected-recommendations
 title: "Rejected recommendations"
 status: active
 last_updated: {{DATE}}
----
+```
 
 # Rejected recommendations
 

@@ -1,11 +1,11 @@
----
+```yaml
 type: concept
 slug: how-we-work
 title: "How we work — {{ORG}} in one page"
 status: draft
 last_updated: {{DATE}}
 linked_pages: [hard-rules, who-is-who, accounts]
----
+```
 
 # How we work
 
