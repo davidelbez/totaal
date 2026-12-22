@@ -24,5 +24,5 @@ Totaal is for the whole company, not only developers. Nobody needs to know git o
 
 ## Rules
 - Every role gets the same foundation: the wiki, the morning report, meeting digests, recommended tasks, the midday check, writing rules. The pack only changes the focus and the plugins.
-- By default, send, publish or change someone's records only on their go-ahead on the final version. A person can open more in `wiki/concepts/autonomy.md`.
+- By default, send, publish or change someone's records only on their go-ahead on the final version. A person can open one named type of message, in their own name, in `wiki/concepts/autonomy.md`.
 - Sensitive roles (finance, people) keep sensitive data out of the wiki: amounts per person, salaries, health, evaluations stay in their system of record; the wiki says where, never what.

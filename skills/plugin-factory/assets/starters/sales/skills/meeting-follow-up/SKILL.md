@@ -15,7 +15,7 @@ description: Writes the follow-up after a sales meeting from its transcript — 
 1. Digest the transcript (meeting-digest method): decisions, actions, owners, dates.
 2. Draft the follow-up: thanks, what we understood, agreed next steps with dates, documents attached.
 3. Move the deal stage only on a clear signal; set a dated next action.
-4. Show the draft; send on go-ahead, unless [[autonomy]] opens it.
+4. Show the draft; send on go-ahead (a member's own line in [[autonomy]] for this type applies).
 
 ## Output
 A short client mail (one request at most) + journal line + deal next action.

@@ -72,7 +72,7 @@ The lead adapts the homes at setup (where tasks live depends on the task tool).
   home: reports/autonomy/YYYY-MM.md
   elsewhere: the report shows the open ones as a view
 - id: blockage
-  information: A time Claude was stopped, and the verdict on it
+  information: A rule of the wiki that stopped useful work, and the verdict on it
   home: reports/blockages/YYYY-MM.md
   elsewhere: a link
 - id: launch

@@ -15,7 +15,7 @@ description: Drafts payment reminders for overdue invoices in the right tone for
 1. Pull overdue invoices; check each is really unpaid in the accounting tool.
 2. Check the journal for context (dispute, renewal under way).
 3. Draft a reminder per client, firmer with each step.
-4. Show the drafts; send on go-ahead, unless [[autonomy]] opens it.
+4. Show the drafts; send on go-ahead (a member's own line in [[autonomy]] for this type applies).
 
 ## Output
 Reminder drafts + journal lines.

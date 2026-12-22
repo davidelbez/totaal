@@ -23,4 +23,4 @@ Highlights · Key numbers (dated) · Wins and losses · Risks · Asks.
 
 ## Rules
 - Only figures cleared for external use. → [[hard-rules]]
-- Send on the lead's go-ahead on the final text, unless the lead opened it in [[autonomy]]. → [[hard-rules]]
+- Send on the lead's go-ahead on the final text. → [[hard-rules]]

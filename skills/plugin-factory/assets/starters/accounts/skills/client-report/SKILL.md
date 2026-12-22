@@ -16,7 +16,7 @@ description: Produces the periodic report for a client — usage or delivery num
 1. Pull the numbers for the period; state totals and scope; flag anything incomplete.
 2. Pick 3 highlights and the issues with their status.
 3. Write next steps with owners and dates.
-4. Draft the cover mail; send on go-ahead, unless [[autonomy]] opens it.
+4. Draft the cover mail; send on go-ahead (a member's own line in [[autonomy]] for this type applies).
 
 ## Output
 Report (client's language, customer-facing name) + cover mail.
