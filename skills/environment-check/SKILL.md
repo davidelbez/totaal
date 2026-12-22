@@ -32,7 +32,7 @@ Find the symptom in `team-setup/references/install-blockers.md` (plan, admin rig
 
 ## A permission that keeps coming back
 - When a task hits the same permission prompt run after run, climb the ladder: an API with its key in the secret store, then a connector. Write the case in the table of `wiki/concepts/tools-and-access.md`.
-- Never solve it by letting Claude act freely without asking. Acts that need the member's yes each time keep it: sending, deleting, paying, accepting terms, changing a security setting.
+- Never solve it by letting Claude act freely without asking. What the team lets Claude do without asking is set in `wiki/concepts/autonomy.md`; it does not remove the application's own prompts.
 - Each time Claude is stopped, **Log a blockage** (`wiki/procedures.md`). The tuning says whether it was a false block, a legitimate one, or a limit of the platform.
 
 ## Rules

@@ -17,7 +17,7 @@ linked_pages: [morning, tuning, autonomy]
 |---|---|
 | **Keep** (or silence) | the element runs as the trunk describes |
 | **Remove** | the element does not run; the reason and the date are written, and it is never asked again |
-| **Change** | the element runs with the member's instruction (scope, form, threshold, time); the instruction wins over the trunk's default, never over a hard rule (proving a zero, the always-human acts, the out-of-scope content) |
+| **Change** | the element runs with the member's instruction (scope, form, threshold, time); the instruction wins over the trunk's default, never over a hard rule (proving a zero, the acts that wait for approval, the out-of-scope content) |
 
 - **In doubt, Keep.** A run never writes Remove on a member's behalf. An uncertain setting stays Keep, and the member's next report shows their table once so they can remove or change.
 - A **single-owner** element runs only for its owner. Another member can keep it as a read-only line: they read the owner's result.

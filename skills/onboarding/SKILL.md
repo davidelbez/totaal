@@ -60,6 +60,6 @@ Trigger: "<name> is leaving", "offboarding".
 - Write a dated handover note linked from their person page.
 
 ## Rules
-- Never create a task, event or message in someone else's name without their explicit go-ahead on the final text. A newcomer starts with the default levels of the autonomy register; nothing is opened for them by someone else.
+- Never create a task, event or message in someone else's name without their explicit go-ahead on the final text. A newcomer starts with the default levels of the autonomy register; they can open more, or stay more cautious, at any time.
 - Never store personal data beyond role and scope: no address, no health, no evaluation.
 - A newcomer's question the wiki could not answer is a gift: log it, every time.
