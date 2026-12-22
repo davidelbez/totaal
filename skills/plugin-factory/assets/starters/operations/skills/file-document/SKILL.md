@@ -5,7 +5,7 @@ description: Files an incoming document (contract, signed form, export, invoice)
 
 # File document
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - the attachment and the mail it came with

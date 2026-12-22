@@ -20,11 +20,13 @@ Most failed installations stop on access, not on Claude. Before the interview, c
 ## Phase 1 — Interview (10 minutes)
 Ask, skipping what the lead already said (the method serves every role, so ask about the whole team, not only the technical side):
 1. Company name, what it sells, to whom (one sentence each).
-2. Team: names, roles, who leads what. Size decides the mode: up to ~5 members → **simple** (people and routines commit on `main`, rebasing first; weekly hygiene); more → **team** (branch per run, daily arbitration). Recommend, then confirm. Also ask who owns the single-owner modules (deals, shared systems) and write them in `wiki/routines/morning.md`.
+2. Team: names, roles, who leads what. Size decides the mode: up to ~5 members → **simple** (people and routines commit on `main`, rebasing first; weekly hygiene); more → **team** (branch per run, daily arbitration). Recommend, then confirm. Also ask who owns the single-owner elements (deals, shared systems, meetings booked) and write them in `wiki/routines/morning.md`.
 3. Working language of the team and of clients. If it is not English, translate the text of the template pages into it at phase 4, but keep file names and frontmatter keys as they are, because the procedures rely on them.
 4. Tools by category: email, calendar, chat, CRM, task tracker, meeting recorder, ticketing, shared drive, BI or product analytics, any other system of record. See `references/interview.md` for the full question set.
 5. **Which base plugins to install.** Load `plugin-factory` and `role-packs`; show the catalogue. Ask which functions exist in the team, which work comes back every week and which hurts most; propose the areas and the role → plugins matrix; confirm.
-6. **Say it plainly**: "These base plugins are a starting point. They will change as your team uses them: every correction, every new habit, every recurring task becomes a rule or a new skill, and everyone receives the updated plugins in their morning report."
+6. **The areas of work**, for each member's three priorities: list 5 to 7 areas in the company's own words (for example accounts, users and support, product, growth, acquisition, security). They are written at the top of `wiki/routines/routine-elements.md`.
+7. **What Claude may do alone.** Read the starting lines of the autonomy register to the lead (`assets/wiki-template/wiki/concepts/autonomy.md`): filing, tickets, wiki fixes and deal stages are done then reported; inferred tasks leave on a batch go-ahead; a message to the outside is always prepared to the end and sent on "ok". Ask what to lower, what to switch off, and note the lead's words. Nothing is opened above these defaults at setup.
+8. **Say it plainly**: "These base plugins are a starting point. They will change as your team uses them: every correction, every new habit, every recurring task becomes a rule or a new skill, and everyone receives the updated plugins in their morning report."
 
 ## Phase 2 — Connect the tools (the push)
 For each tool named:
@@ -51,6 +53,9 @@ Open a session (`<lead>`, `session`, `setup`) and fill, from connected sources f
 - `onboarding/who-is-who.md` and one page per member in `entities/team/`.
 - `onboarding/glossary.md` — the company's words, product names, acronyms.
 - `concepts/tools-and-access.md` — the table from phase 2.
+- `concepts/autonomy.md` — the register as the lead settled it in phase 1, each line with `decided:` and their words; one row per line in the history.
+- `concepts/single-source.md` — adapt the homes to the company's tools (where tasks live, where contract dates live). Ask rather than guess: a wrong home blocks every commit.
+- `concepts/time-per-account.md` — only if the lead wants to know what each account costs: fill the settings table together; otherwise leave it in draft, and the element stays off.
 - Accounts: from the CRM, the 5–15 most active accounts → one folder each from the template (card + journal), with `last_interaction` and `scanned_until` set honestly (unknown → leave empty; lint will flag it).
 - Existing knowledge (shared drive docs, an old wiki, notes): ingest source by source with the `company-wiki` skill; register each in `raw/manifest.md`.
 - Add 3–5 company-specific quests to `onboarding/first-week-quests.md`.
@@ -65,7 +70,8 @@ The base plugins chosen in phase 1 are installed (phase 3); the core plugin (`<o
 Create scheduled tasks with the session's scheduling tool (load it through ToolSearch; never the local cron tools). Each prompt is a **pointer** — templates in `references/scheduled-prompts.md`. Default plan, spaced at least 15 minutes apart:
 - team mode: daily arbitration on weekdays before the team starts (one owner);
 - simple mode: weekly hygiene (one owner);
-- evening tuning on weekdays (the lead, or each member who patches skills);
+- the tuning runs inside each member's morning routine (no task of its own). A member who wants corrections shipped a day earlier in team mode gets a separate tuning task on weekday evenings;
+- optional: a service account for the routines that belong to nobody, and the product watch (`references/service-account.md`);
 - weekly product-feedback synthesis if the company ships a product (`wiki/routines/product-feedback-weekly.md`);
 - each member's morning routine is created during their onboarding (phase 7).
 Steps that need a browser (tools with no connector) go in a separate task tied to the owner's computer, never in the cloud tasks. Tell the lead which approval setting each task got. A task whose runs ask for approval will stall unattended: propose switching it to automatic approval in its settings if the organisation allows it; otherwise say which phases will be skipped. Order: the arbitration first, then the morning routines, at least 15 minutes apart, in the team's time zone (`CRON_TZ=<zone>`).
@@ -76,6 +82,7 @@ Load `onboarding` and run its **system half** for each member present (GitHub se
 ## Phase 8 — Verify and hand over
 - Team mode: run the arbitration once now (load `arbitration`), so the setup branch lands on `main` before anyone is onboarded.
 - **Lint** (`wiki/procedures.md`): 0 block, with the number of pages read.
-- Each scheduled task exists, holds a pointer prompt, and its first run is dated.
+- Each scheduled task exists, holds a pointer prompt, and its first run is dated. Each routine scheduled has its line in `wiki/registers/launches.md` (**Register a launch**): what it must produce, how that is measured.
+- The autonomy register carries the lead's decisions with their words, and **Check single source** passes on the whole wiki.
 - Every tool of `tools-and-access` has a rung and a status.
 - Report to the lead in 10 lines: what runs when, what is connected and what is not (with the one action to fix it), what to fill this week, and the sentence to give each newcomer: "ask Claude: start my onboarding".

@@ -5,7 +5,7 @@ description: Drafts the reply to a support request in the tone of past answers, 
 
 # Support reply
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - the ticket and its history

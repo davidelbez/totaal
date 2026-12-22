@@ -10,6 +10,8 @@ contract_end: YYYY-MM-DD
 renewal_decision: YYYY-MM-DD
 last_interaction: YYYY-MM-DD
 scanned_until: YYYY-MM-DD
+mail_domains: []
+keywords: []
 last_updated: YYYY-MM-DD
 sources: []
 linked_pages: []
@@ -32,10 +34,10 @@ linked_pages: []
 - 
 
 ## Opportunities and renewal
-- Renewal decision expected: YYYY-MM-DD (contract ends YYYY-MM-DD)
+- Contract end and renewal decision: in the properties above, their only home.
 - Expansion signals (dated, with source):
 
 ## Journal
-→ [[<slug>-journal]] — last entry: 
+→ [[<slug>-journal]] (a pointer: never copy an entry here)
 
 ## Disputes

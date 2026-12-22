@@ -17,3 +17,8 @@ last_updated: {{DATE}}
 - A scheduled task holds a pointer to its trunk in `wiki/routines/`, never a copy.
 - The mechanics (open, commit, index, log, lint, build) are written in [[procedures]]. Claude carries them out itself; there is no program to run.
 - A rule broken twice is a placement problem before it is a content problem.
+- Each piece of information has one home; the register of homes is in [[single-source]], and it is checked at every commit.
+- What Claude does alone, and at which level, is in [[autonomy]]. Its actions done alone and the times it was stopped are logged; the tuning moves the levels from the team's feedback.
+- Anything new put in service has a line in [[launches]] and is reviewed at day 7 and day 30. Silence is a failure.
+- What the team taught Claude is kept habit by habit in [[ai-education]].
+- The morning routine is a list of elements ([[routine-elements]]). Each member keeps, removes or changes each one; the same list is the run's checklist.

@@ -13,6 +13,7 @@ Create `notes/YYYY-MM-DD-team-review.md`:
 2. **Previous decisions** — each with a completion score (done / partial / no) read from the ~~task tracker status, not from memory.
 3. **Improvement areas** — empty, ready for DESC.
 4. **New decisions** — empty table: decision · owner · deadline.
+5. **Working with Claude** — pre-filled from `wiki/concepts/autonomy.md` and the two journals: levels that moved since the last review, actions marked "to correct" or "not alone", false blocks fixed, launches found `silent` or `not-kept`. The session decides what to open, lower or switch off; each decision is written in the register with the words used.
 
 ## DESC (for each improvement area)
 - **Describe** the observable fact, without judgement.

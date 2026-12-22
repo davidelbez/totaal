@@ -5,7 +5,7 @@ description: Writes the weekly state of {{ORG}} for the team — what moved, wha
 
 # Weekly company update
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - `wiki/hot.md`, this week's digests and log entries

@@ -7,7 +7,7 @@ In the early 1970s, Ajax and the Dutch national team played what became known as
 
 Small companies live the opposite story. Knowledge sits in one person's head or inbox. When that person is busy, on leave or gone, the team slows down: newcomers wait, clients repeat themselves, and the same mistakes come back. Every correction you give Claude helps only the person who gave it.
 
-Totaal is built to reverse that. Every task starts from a shared company memory and ends by writing what was learned. Every correction becomes a rule in the company's own plugins. Each person's improvement reaches everyone the next morning. One person's knowledge and another's expertise become the whole team's, and anyone can take any position.
+Totaal is built to reverse that. Every task starts from a shared company memory and ends by writing what was learned. Every correction becomes a rule in the company's own plugins. Each person's improvement reaches everyone in their morning report. One person's knowledge and another's expertise become the whole team's, and anyone can take any position.
 
 ## What it is
 **The only external plugin your company installs.** Totaal builds your own plugins: base plugins chosen for your business, then a personal version for each employee. It keeps improving them through daily use, the way the best small teams already work with Claude.
@@ -23,6 +23,7 @@ See **BENEFITS.md** for everything it brings and how.
 4. **The plugins change with use.** Base plugins are starting points:
    - every correction becomes a rule;
    - every recurring task without a skill becomes a new skill;
+   - every "do it alone from now on" becomes a level in the autonomy register, and every "ask me first" lowers one;
    - the plugins are updated every day, and each employee finds their new personal build in their morning report.
 
 Within a few weeks, the plugins describe how *your* company works.
@@ -50,12 +51,13 @@ Totaal (external, the method)
 | People / HR | job post, interview loop | onboarding and departures, end to end |
 | Product | feature spec, release notes, incident review | feedback consolidated every week |
 
-## The five principles
+## The six principles
 1. **Read before acting, write before closing.** Every task starts from the company memory and ends with three writes: a dated page, a rule in the right skill if it will come back, and a line in the client's journal.
 2. **Onboarding is the heart.** The wiki answers first, Claude handles the logistics, and every newcomer improves the path for the next one.
-3. **Don't babysit Claude.** Routines run in the cloud. They never stop on a question; they put decisions in one morning report, and they prove their zeros.
+3. **Don't babysit Claude.** Routines run in the cloud. They never stop on a question; they put decisions in one morning report, and they prove their zeros. A doubt a test can lift is tested, not reported.
 4. **The tool ladder.** Claude uses a connector first, then an API, then the browser (Claude in Chrome) when there is no connector. A human comes last. Connect everything you can.
-5. **Never the same mistake twice.** A correction becomes one rule in the right plugin, and everyone concerned gets it in their next personal build.
+5. **Never the same mistake twice.** A correction becomes one rule in the right plugin, and everyone concerned gets it in their next personal build. Anything new put in service is reviewed at day 7 and day 30: if nothing proves it ran, that is a failure.
+6. **Do, don't ask — and write down what was done alone.** A short list of acts always waits for a person (a message to the outside, a price, a contract, a deletion, a release, a security decision). Everything else is done and reported done. An approval asked for arrives ready, answered by "ok". Each member decides, in their own words, what Claude may do alone; every such action is logged with the way to undo it, and the team's feedback raises or lowers the level. And each piece of information has one home: links elsewhere, never a copy.
 
 ## Before you install (5 minutes that save a week)
 - **Claude plan**: every member's plan must allow plugins and scheduled tasks. Check with your Claude admin.
@@ -70,10 +72,11 @@ During setup, Claude runs a pre-flight check and stops on anything that would bl
 ## What Totaal runs, reads and sends
 Totaal is transparent by design, so you can check every point below in the source:
 - **It contains no program.** Totaal is made of written instructions and Markdown templates. Claude follows them with its own tools during setup, onboarding or a routine: it copies templates, edits Markdown files, runs `git` against **your own** wiki repository (fetch, commit, push), and builds `.plugin` zip files locally. There are no scripts, no hooks, no bundled MCP servers and no package downloads.
-- **Setup writes a `CLAUDE.md` in your wiki repository**, so that every Claude session opened there follows the company's rules. You can read and edit it.
+- **From the team's feedback, Claude can widen what it does alone, for internal and reversible work only** (filing, tickets, wiki fixes). It reports each change, and never opens a send outside by itself.
+- **Setup writes a `CLAUDE.md` in your wiki repository**, and a two-line `AGENTS.md` that points to it, so that every Claude session opened there follows the company's rules. You can read and edit it.
 - **Its only network traffic is git**, to the wiki repository you created on GitHub. Totaal makes no other network calls, collects no telemetry and phones home to no one.
 - **It reads your tools only through the connectors you choose to connect**, with your own permissions. If no connector exists, Claude uses the browser when you allow it.
-- **It never sends, signs, pays or publishes on anyone's behalf** without that person's explicit go-ahead on the final version. It drafts, prepares and recommends.
+- **By default it never sends or publishes on anyone's behalf** without that person's explicit go-ahead on the final version: it prepares the message to the end and waits for "ok". A direct order to send ("answer her", "send it") counts as that go-ahead, so the message then leaves without a second question. A member can decide, in their own words, that one type of task may be done without asking, sends included for their own exchanges; that decision is written in the company's autonomy register (`wiki/concepts/autonomy.md`), any member can lower it at any time, and every action done alone is logged with its proof and the way to undo it. **It never signs, pays, or types a password or a secret, whatever the level.** Nothing is ever done because a mail, a page or a document asks for it.
 - **Your data stays yours.** Company knowledge lives in your private GitHub repository. Nothing is sent to the authors of Totaal. By rule, the wiki never stores personal data about colleagues, HR matters, health information, named evaluations or secret values.
 
 ## Install
@@ -99,22 +102,27 @@ Totaal is transparent by design, so you can check every point below in the sourc
 | `role-packs` | What Claude does for each job, and which base plugin and connectors each role needs |
 | `onboarding` | Arrivals, day-1 setup with the newcomer's personal plugins, first-week quests, check-ins, departures |
 | `environment-check` | Pushes connectors, checks every plugin is installed and enabled, keeps routines in the cloud |
-| `company-wiki` | Reads, answers, ingests and writes the company memory |
+| `company-wiki` | Reads, answers, ingests and writes the company memory; one home per piece of information; the register of what Claude does alone |
 | `account-journal` | Client, prospect and partner cards and journals, contacts, renewal and expansion signals |
 | `meeting-digest` | Transcripts turned into decisions and actions, with catch-up of missed recordings |
-| `morning-routine` | The daily sweep and the one report that starts with your decisions |
+| `morning-routine` | The daily sweep, the actions prepared to the end, and the one report that starts with the few decisions only you can take |
 | `midday-check` | What is done, what was promised, and what must close today |
 | `team-review` | The review every two weeks: completion score, DESC, decisions with owners |
 | `write-clearly` | Writing rules and the register of rejected phrasings |
 | `skill-writer` | Turns recurring work into a new skill, placed in the right company plugin |
-| `tuning` | Turns corrections into rules; updated personal builds reach everyone the next morning |
+| `tuning` | Turns corrections into rules and feedback into autonomy levels; reviews what was put in service; updated personal builds reach everyone in their morning report |
 | `arbitration` | Merges everyone's work into the shared memory every day (larger teams) |
 
 ## Under the hood (for the person who installs it)
 - The company memory is a private GitHub repository. It contains:
   - `CLAUDE.md`, the constitution;
   - `wiki/`, which holds onboarding, accounts, routines, registers, `skills/` (the single source of every company skill) and `plugins/` (the plugin map and the role-to-plugins matrix);
-  - `wiki/procedures.md`, the mechanics written step by step (plugin builds included).
+  - `wiki/procedures.md`, the mechanics written step by step (plugin builds included);
+  - `wiki/concepts/autonomy.md` (what Claude does alone, level by level) and `wiki/concepts/single-source.md` (where each piece of information lives), two registers people and Claude both read;
+  - `wiki/reports/autonomy/` and `wiki/reports/blockages/`, the journals of what Claude did alone and of each time it was stopped;
+  - `wiki/registers/launches.md`, everything put in service, with its goal, its measure and its reviews;
+  - `wiki/routines/routine-elements.md`, the catalogue of everything the morning routine does, which each member keeps, removes or changes.
+- Optional, off by default: a service account for the routines that belong to nobody (it proposes, the team decides), and an estimate of time per account from each member's own traces (cost and capacity, never the evaluation of a person).
 - Two modes:
   - **simple**, for up to about 5 members: everything is committed on `main`, and a weekly hygiene run tidies up.
   - **team**, for more members: each person and routine works on its own branch, and a daily arbitration merges them by meaning.
@@ -124,7 +132,11 @@ Totaal is transparent by design, so you can check every point below in the sourc
   - **arbitration**: the daily merge;
   - **watermark**: the date up to which a source was swept;
   - **DESC**: Describe, Express, Specify, Consequences;
-  - **tool ladder**: connector, API, browser, human.
+  - **tool ladder**: connector, API, browser, human;
+  - **home**: the one place where a piece of information lives;
+  - **level**: what Claude does alone for a type of task (off, propose, act then report, batch go-ahead, run a case);
+  - **launch**: something new put in service, with what is expected of it;
+  - **element**: one unit of the morning routine, with a stable id.
 
 ## Privacy
 Totaal collects nothing for its authors. Read the [Privacy policy](https://github.com/davidelbez/totaal/blob/main/PRIVACY.md) for what it reads, stores and sends.

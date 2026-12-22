@@ -29,18 +29,24 @@ For companies under 100 people, and for every job in them. Each benefit names th
 | One source of truth for the whole company | A git-backed wiki on GitHub that Claude maintains. Every session reads it before acting and writes to it before closing (the three writes). |
 | Answers you can trust | Every answer cites its sources and the date of the newest one, and warns when that date is older than 7 days. The wiki is never mistaken for proof that something didn't happen. |
 | Every client has a complete memory | One card and one newest-first journal per account. Every contact named is updated in the same session. Contract-end and renewal dates are tracked separately. |
+| The same fact is never right on one page and stale on three | Each piece of information has one home, listed in a register people and Claude both read. Everywhere else there is a link. The check runs at every save, and the daily merge turns old copies into links. |
 | Decisions don't get relitigated | Debated topics get a decision page with options, owner and date. Contradictions are kept side by side with their sources, never silently overwritten. |
 | Meetings turn into action | Transcripts, never AI recaps, are turned into decisions, actions and risks, filed with the account. Missed recordings are caught up by comparing IDs, not time windows. |
 
 ## 3. Claude works while you don't (don't babysit Claude)
 | Benefit | How |
 |---|---|
-| Every morning, one report with only what needs you | A cloud routine per person sweeps mail, calendar, CRM, chat, tickets and recordings. The report opens with at most 3 decisions waiting on you. |
+| Every morning, one report with only what needs you | A cloud routine per person sweeps mail, calendar, CRM, chat, tickets and recordings. The report opens with at most 5 decisions only you can take, each with its default. |
 | Tomorrow's meetings are prepared tonight | Each client meeting gets a prep page listing what is already decided, so settled topics are not reopened. |
-| Tasks are proposed, not imposed | Claude recommends; you Approve, choose Later, or mark Not interested in one reply. Refusals are remembered and never proposed again. |
+| Tasks arrive with their action ready | Every task in the report comes with its action prepared to the end: the draft with its recipient, the invitation, the CRM write. You answer Approve, Adjust, Later, Not interested or Already done, in one reply. Refusals are remembered and never proposed again. |
+| Claude does what it can instead of asking | A short list of acts always waits for you (a message to the outside, a price, a contract, a deletion, a release, a security decision). Everything else is done and reported done. An approval asked for is answered by "ok". |
+| You decide what Claude does alone, in your own words | "Do it alone from now on" or "ask me first" is written in the autonomy register with your words. Five levels per type of task, from off to running a whole case. |
+| Nothing done alone is hidden | Every action done without your approval is logged with its proof and the way to undo it, and listed in your report until you say Ok, To correct or Not alone. Your feedback raises or lowers the level. |
+| You stop repeating "yes, you can" | Each time Claude was stopped is logged. A block you lift is a decision and is never raised again; the tuning fixes the rules that blocked for nothing. |
+| A routine that fits each person | The morning routine is a catalogue of elements. Each member keeps, removes or changes each one, and ranks three priorities that order their report. The same list is the run's checklist, so nothing is skipped silently. |
 | Runs don't stall waiting for you | Scheduled runs never stop on a question. They decide, say which reading they took, and batch decisions into the report. |
 | No laptop needs to stay awake | Routines run in the cloud. Only browser steps for tools without a connector run on a member's computer. |
-| Silent failures become visible | Every zero has to be proven. A run states its totals, names the phases it lost, and ends with "what could this run have done better". |
+| Silent failures become visible | Every zero has to be proven. A run states its totals, names the phases it lost, and ends with "what could this run have done better". A doubt a test can lift is tested in the run; a limit is repaired by another way and the phase replayed. |
 
 ## 4. Every tool reachable, without manual copy-paste
 | Benefit | How |
@@ -53,6 +59,8 @@ For companies under 100 people, and for every job in them. Each benefit names th
 | Benefit | How |
 |---|---|
 | A correction never has to be given twice | Inline tuning: each correction becomes one rule in the right skill, linked to the page that explains it, and included in everyone's next personal build. |
+| New rules and routines are checked, not assumed | Everything put in service gets a line: what must change, how it is measured, the threshold. Reviews at day 7 and day 30. If nothing proves it ever ran, the verdict is "silent", and that is a failure to fix. |
+| What the team taught Claude is not lost | Each correction, reproach or instruction is kept habit by habit, with the member's words and the rule it produced. A habit taught three times points to a rule that is badly placed. |
 | Repeat mistakes are fixed at the root | A rule broken twice is treated as a placement problem: wrong skill loaded, rule buried, rule kept only in personal memory, or no step to reread it. |
 | Your best practices become company skills | `skill-writer` turns recurring work (reports, quotes, support replies) into skills, placed in the right company plugin and shipped in everyone's personal build. |
 | Everyone benefits from everyone's improvements | Improvements are proposed to every member. Adoption is tracked per person, and each choice is remembered so nothing is asked twice. |
@@ -61,6 +69,8 @@ For companies under 100 people, and for every job in them. Each benefit names th
 | Benefit | How |
 |---|---|
 | Safe parallel work, even with many routines | Team mode gives every run its own branch. One daily arbitration merges the branches by meaning, deduplicates, flags contradictions and lints. |
+| Shared routines that depend on nobody's holidays (optional) | A service account carries the daily merge and the product watch. It analyses and proposes; the team decides at its weekly review. It alerts only when users are blocked today. |
+| Know what each account costs (optional) | Each member's routine estimates their own time per account from their own traces (meetings, mails sent, tasks closed, sessions). It serves cost and capacity, never the evaluation of a person. |
 | Clear midday focus | The midday check shows what was done (with proof), promises not kept, and what must close today. |
 | Continuous improvement without blame | A review every two weeks: completion score of past decisions, DESC improvement areas, and new decisions with an owner and a deadline. |
 | Clearer communication | Shared writing rules, length caps by text type, and a register of rejected phrasings that is reread before every delivery. |

@@ -22,13 +22,16 @@ last_updated: {{DATE}}
    - two members' blocks on the same account both stay;
    - the same event logged from two mailboxes is deduplicated, keeping the fuller line;
    - cumulative fields are merged by prepending;
-   - plugin versions: keep the highest.
+   - plugin versions: keep the highest;
+   - the journals of `reports/autonomy/` and `reports/blockages/` are merged by union: every line of every branch stays, each id once;
+   - a level of [[autonomy]] changed on two branches: a member's own words win over the tuning, and the more cautious level wins between two members (order in [[autonomy]]: 0, 1, 3, 2, 4).
    A branch that cannot be merged is listed in the digest with the file and both versions. A direct commit on `main` outside arbitration is reported as an anomaly.
 5. **Review the day's commits** (window = since the last commit whose subject starts with `arbitration:`):
    - contradictions → settle on a dated source, or record both under `## Disputes`. Never invent a compromise. Never delete content on the strength of one contribution;
    - someone else's declared status cleared or changed → restore it and tell the person in their next report;
    - the only content arbitration deletes: sensitive HR/legal content about staff, internal company finances, secret values. It cuts the passage, not the commit, and leaves a vague trace in the digest;
-   - housekeeping: deduplicate, check frontmatter, `[[links]]`, anchors; no KPI copied into a journal.
+   - housekeeping: deduplicate, check frontmatter, `[[links]]`, anchors; no KPI copied into a journal;
+   - **Check single source** ([[procedures]]) on the whole wiki: copies between two branches of the day, and a few pages of the old stock per run. A copy becomes a link to its home; a new kind of information found without a home is listed in the digest.
 6. **Index, log, hot**: every new page is in the index with a one-line summary; one log entry `arbitration`; `hot.md` rewritten if the state changed.
 7. **Lint once** at the end ([[procedures]]). Apply unambiguous fixes; anything needing judgement goes to the digest. A green lint is checked too: confirm how many pages were really read.
 8. **Bump the changed plugins** once: for each company plugin whose skills changed since the last arbitration, version = highest seen on `main` and every branch + 1; then build each one once in a scratch folder (**Build plugins**) to prove it packages. Members receive their personal build in their next morning report.

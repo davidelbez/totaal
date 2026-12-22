@@ -5,7 +5,7 @@ description: Produces the periodic report for a client — usage or delivery num
 
 # Client report
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - the last report sent to this client (start from its structure)

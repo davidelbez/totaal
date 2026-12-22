@@ -5,7 +5,7 @@ description: Prepares a renewal 90, 60 and 30 days before the decision date — 
 
 # Renewal prep
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - the card (contract end and renewal decision dates are distinct)

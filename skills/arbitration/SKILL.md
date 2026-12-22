@@ -17,11 +17,16 @@ Execute `wiki/routines/arbitration.md` (the trunk). This skill holds the judgeme
 - The same event logged from two mailboxes is one line: keep the fuller one, keep both sources.
 - Cumulative fields (lists, history) are merged by prepending, newest first.
 - Plugin manifests: keep the highest version.
+- Autonomy and blockage journals: union of the lines, each id once. A level changed on two branches: a member's own words win over the tuning; between two members, the more cautious level wins (0, 1, 3, 2, 4 from most to least cautious) and both are told.
 - A branch that cannot be merged is listed in the digest with the file and both versions; the branch stays.
 
 ## Contradictions
 - Settle only on a dated source (newest authoritative source wins, and say which).
 - Otherwise record both under `## Disputes` with their sources. Never invent a compromise. Never delete content on the strength of one contribution.
+
+## One home per piece of information
+- **Check single source** (`wiki/procedures.md`) on the whole wiki, after the merges: the same fact written by two branches of the day becomes one line at its home and links elsewhere; a few pages of the old stock are treated per run.
+- A kind of information with no home in `wiki/concepts/single-source.md` is listed in the digest for the lead. The arbitration does not invent a home.
 
 ## What arbitration removes (and only this)
 - Sensitive HR or legal content about staff, internal company finances, secret values. Cut the passage, not the commit; leave a vague trace line in the digest.

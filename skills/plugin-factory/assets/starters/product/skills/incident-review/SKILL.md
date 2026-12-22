@@ -5,7 +5,7 @@ description: Writes the review of an incident — timeline, impact, cause, fixes
 
 # Incident review
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - logs, alerts, messages during the incident

@@ -5,7 +5,7 @@ description: Writes release notes in plain language for the whole team and for c
 
 # Release notes
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - merged changes and closed tickets since the last release

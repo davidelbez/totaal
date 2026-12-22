@@ -11,16 +11,22 @@ last_updated: {{DATE}}
 
 # Preferences — <name>
 
+## My priorities (three, ranked; I reorder them when my week changes)
+1. 
+2. 
+3. 
+
 ## Report
-- Format: inline report (default) · document · direct questions
+- Format: inline report (default) · page (one page updated each morning, its link at the top) · document · direct questions
 - Language: 
 
 ## Schedule
-- Morning routine: weekdays at <hh:mm>, cloud task id <…>
-- Tuning: <none | weekdays hh:mm>
+- Morning routine: weekdays at <hh:mm> (or on my word, when I start my day), cloud task id <…>
+- Tuning: <in my morning routine (default) | its own task, weekdays hh:mm | none>
 
-## Modules refused (silence = the module runs)
-- <module> — refused YYYY-MM-DD — reason
+## My elements (silence = Keep; the catalogue is `wiki/routines/routine-elements.md`)
+| Element | Setting (Keep · Remove · Change) | My instruction or my reason | Date |
+|---|---|---|---|
 
 ## Connectors
 - Connected: 
