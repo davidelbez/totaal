@@ -23,12 +23,12 @@ last_updated: {{DATE}}
 - **Self-check**: is my prompt a pointer or a frozen copy of this procedure? If it is a copy, run THIS page instead, phase by phase, and report the drift at the top of the report. Only the running task can see its own prompt.
 - **Continuity**: compare the last run date in `wiki/log.md` with today. If runs were missed, widen every window to cover the missed days.
 - **Date**: take it from the system clock (`date`), never infer it. Convert tool timestamps (often UTC) to local time and say so.
-- **Do, don't ask.** The action rule of the constitution applies to this run. Read the level of each type of task in [[autonomy]]. What the run can do, it does and reports done; it never queues it as a recommendation.
-- **Never stop on a question.** Take the most reasonable reading, write which one, put the decision in the report.
+- **Do the work, then report it.** The action rule of the constitution applies to this run. Read the level of each type of task in [[autonomy]]. What the run can do, it does and reports done; it never queues it as a recommendation.
+- **Never stop on a question.** Take the most reasonable reading, write which one, put the decision in the report. A step that meets a permission prompt nobody is there to answer is skipped and named under "Limits".
 - **Prove every zero**: a tool that failed or was never called means "unknown", never "nothing". State the total, the filter, the excluded count, then the conclusion.
-- **Test a doubt that a test can lift.** A connection, a secret, a service, a send, a setting: test it in the run. The report gives the result of the test, never "nothing proves that".
-- **Repair and replay** (`limits`): a refused connector, a closed session, an incomplete pagination or an unread page is repaired by another rung of the tool ladder, and the phase is replayed, before the report. Only what is still impossible after a second way goes to "Limits", with the way tried.
-- **Name the lost phases**: connector never installed → note once; was working and now fails → incident; tools stripped in an unattended run → name the phases that were lost.
+- **Test a doubt that a test can lift.** A connection, a secret, a service, a setting: test it in the run, when the test changes nothing outside. The report gives the result of the test, never "nothing proves that".
+- **Repair and replay** (`limits`): a connector in error, a closed session, an incomplete pagination or an unread page is repaired by another rung of the tool ladder, and the phase is replayed, before the report. Only what is still impossible after a second way goes to "Limits", with the way tried. A permission prompt or a "no" is not a limit to repair: the action stops there.
+- **Name the lost phases**: connector never installed → note once; was working and now fails → incident; a tool not available in a scheduled run → name the phases that were lost.
 - **Run independent gathering in parallel** (sub-agents in one message). A sub-agent's brief carries the rules it needs and the full paths: sub-agents do not read this page.
 
 ## 0. Yesterday first (`yesterday`)
@@ -85,7 +85,7 @@ last_updated: {{DATE}}
 - **Roll-call**: mark each element of the checklist held, degraded or not held ([[routine-elements]]). Replay what is not held and can be.
 - Self-review against the known error classes above. Optionally hand the diff to a read-only verifier sub-agent.
 - **Check a journal line** ([[procedures]]) for every new journal line: already logged, or asserting an absence that the journal contradicts.
-- **Log an autonomous action** ([[procedures]]) for each action of this run done without prior approval, and **Log a blockage** for each time the run was stopped.
+- **Log an autonomous action** ([[procedures]]) for each action of this run done without prior approval, and **Log a blockage** for each rule of the wiki that stopped useful work.
 - **Expire recommendations** ([[procedures]]) (lines older than 7 days are archived, not counted as rejections).
 - Update index, log (one entry with the roll-call), rewrite `hot.md`.
 - **Commit** ([[procedures]]) with the message `routine: morning <me> <date>` and the roll-call as body.
@@ -93,7 +93,7 @@ last_updated: {{DATE}}
 ## 9. The report (`report`)
 Format: the one the preferences page asks for (inline by default; a page when the member prefers one, with its link at the top). Order:
 0. New personal plugin build, when there is one. "Time files: N of M up to date", when one is late.
-1. **Only you** — at most 5 points. A decision only I can take (a price, a contract, a commitment, a security or privacy choice, words only I have): the question, and the default choice applied if I do not answer. Structural-debt items from `registers/structural-debt.md` that concern me come first.
+1. **Only you** — at most 5 points. A decision only I can take (a price, a contract, a commitment, a security or privacy choice, words only I have): the question, and the choice Claude recommends. Nothing is committed until I answer. Structural-debt items from `registers/structural-debt.md` that concern me come first.
 2. **To launch on your go-ahead** — every action prepared to the end: the draft with its recipient and its link, the invitation ready, the CRM write described. Each with **Approve · Adjust · Later · Not interested · Already done**. An approval is answered by "ok", never by more work from me.
 3. **Done alone by Claude** — the actions of the autonomy journal still without feedback, each with **Ok · To correct · Not alone** and a comment field.
 4. Today's and tomorrow's meetings, with their prep pages · the team's priorities.
@@ -106,7 +106,7 @@ Format: the one the preferences page asks for (inline by default; a page when th
 11. **Could this run have been better?** 3–5 points: what was missed, why, the fix.
 
 Rules of the report:
-- **Every task listed has its line in block 2, or is reported done in block 3 or 5.** A task without a prepared action is a hole, counted in the roll-call. A decision of price or contract goes to block 1 with its question and default.
+- **Every task listed has its line in block 2, or is reported done in block 3 or 5.** A task without a prepared action is a hole, counted in the roll-call. A decision of price or contract goes to block 1 with its question and a recommendation.
 - A proposal that a third party would see is worked to the end, with all the context the wiki and the tools hold (the account's journal, the last exchange, what is already settled). A heavier run is an acceptable price.
 - Every topic carries a reply field. All answers come back in ONE message, applied on the next turn. A line's own instruction wins over the block header.
 

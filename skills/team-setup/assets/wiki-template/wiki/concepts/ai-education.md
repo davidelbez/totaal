@@ -13,7 +13,7 @@ linked_pages: [autonomy, wiki-and-skills]
 
 ## How it is fed
 - **Who writes it**: the tuning of each member. It rereads yesterday's routine session, the member's working conversations, the replies to the report and the chat threads where the member corrected Claude.
-- **What counts as an exchange**: a correction ("no, it is…"), a reproach ("why did you…"), an instruction given afterwards ("do it without asking me"), an approval that settles something ("ok, keep this format"), a detail that changes the action ("I meant January").
+- **What counts as an exchange**: a correction ("no, it is…"), a reproach ("why did you…"), an instruction given afterwards ("put the figures first"), an approval that settles something ("ok, keep this format"), a detail that changes the action ("I meant January").
 - **One entry**: date · member · what Claude did · what the member answered (short, their words) · the habit kept · where it is applied (link to the rule in the skill, the trunk or the preferences page).
 - **Filed by habit.** An exchange that confirms an existing habit is added under it. A habit that comes back three times is a signal for the tuning: the rule existed and was not applied, so it is a placement problem ([[wiki-and-skills]]).
 - Actions done alone and their feedback, line by line, stay in the journal of [[autonomy]]. This page keeps the lesson.

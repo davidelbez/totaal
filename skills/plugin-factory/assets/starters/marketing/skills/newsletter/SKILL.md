@@ -14,7 +14,7 @@ description: Drafts the newsletter from what happened since the last one — rel
 ## Steps
 1. List candidate items since the last issue; pick the strongest 3–5.
 2. Write each item: what it is, why it matters to the reader, one link.
-3. Prepare the draft in ~~email marketing; schedule on go-ahead, unless [[autonomy]] opens it.
+3. Prepare the draft in ~~email marketing; schedule on go-ahead (a member's own line in [[autonomy]] for this type applies).
 
 ## Output
 Newsletter draft.

@@ -33,7 +33,7 @@ Execute `wiki/routines/tuning.md`. The essentials it encodes:
 6. **A rule already written, broken again.** Diagnose placement before adding text: the rule is in a skill that was not loaded (move it, or add a pointer where it is needed) · it lives only in someone's personal memory (bring it into the shared skill) · it is buried in prose (promote it) · it is well placed but no step rereads it (patch the routine). Count full reads of very large pages as recurrence too.
 
 7. **Feedback on what Claude did alone.** "Ok", "to correct", "not alone", and every sentence such as "do it alone", "ask me first", "you could have done it": **Review autonomy** (`wiki/procedures.md`) moves the levels of `wiki/concepts/autonomy.md`, applied directly and reported done. Never above a ceiling, never against a member's decision.
-8. **A blockage.** Each open line of `wiki/reports/blockages/` gets its verdict: `false-block` (fix our rule now), `legitimate`, or `platform` (a limit the wiki does not lift).
+8. **A blockage.** Each open line of `wiki/reports/blockages/` gets its verdict: `false-block` (fix our rule now) or `legitimate`. Only rules of the wiki are in it: never permission prompts or Claude's own refusals.
 9. **A launch due for review.** **Review launches**: measured at the source, verdict `kept`, `not-kept`, `silent` or `not-measurable`. `silent` is a failure.
 10. **An exchange that teaches a habit** goes to `wiki/concepts/ai-education.md`, under its habit. Three exchanges on the same habit are signal 6.
 

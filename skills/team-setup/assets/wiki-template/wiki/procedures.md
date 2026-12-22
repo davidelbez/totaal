@@ -37,7 +37,7 @@ Inputs: a message `action: object`, a body, and the exact list of files.
 2. If other files are already staged, unstage them. Nothing is lost.
 3. If an existing skill or `wiki/log.md` changed, do **Check a skill patch** first.
 4. Do **Check single source** on the lines added. A blocking breach is fixed before the commit.
-5. The commit carries its own traces: the line of each action done without prior approval (**Log an autonomous action**), of each time the session was stopped (**Log a blockage**), and of each novelty put in service (**Register a launch**).
+5. The commit carries its own traces: the line of each action done without prior approval (**Log an autonomous action**), of each rule of the wiki that stopped useful work (**Log a blockage**), and of each novelty put in service (**Register a launch**).
 6. `git add` the listed files only, never everything at once. Commit with the message and body.
 7. In simple mode, `git pull --rebase origin <main>`. On a conflict, read both versions and merge by meaning.
 8. `git push -u origin <branch>`. Retry once on a network error. Never force-push.
@@ -115,10 +115,11 @@ At each tuning. For each type that has lines in the journals of the last two mon
 4. Write each change in the register and in its history (date, type, before → after, "tuning", the journal lines). Report: one line per type changed, and the count of actions still without feedback.
 
 ## Log a blockage
-Each time Claude was stopped — by a rule of the wiki or of a skill, by its own refusal, or by the application — one line at the end of `wiki/reports/blockages/YYYY-MM.md` (created on first use):
-`- [blo-xxxxxxxx] YYYY-MM-DD HH:MM · by: <member> · where: <cloud or computer> · source: <our rule (which) | Claude | application> · tool: <tool or —> · what: <what was stopped, one sentence> · answer: <the member's words, or —> · verdict: —`
-- The member lifted it ("yes you can", "do it") → write the decision in the register of `wiki/concepts/autonomy.md` in the same turn, and `answer:` here.
-- The tuning fills `verdict:` with `false-block`, `legitimate` or `platform`, and what was changed.
+When a rule of the wiki or of a company skill stopped work the member wanted, one line at the end of `wiki/reports/blockages/YYYY-MM.md` (created on first use):
+`- [blo-xxxxxxxx] YYYY-MM-DD HH:MM · by: <member> · where: <cloud or computer> · rule: <page or skill, and the line> · what: <what was stopped, one sentence> · answer: <the member's words, or —> · verdict: —`
+- Never for a permission prompt or a refusal by Claude: those are respected as they are, and this journal does not track them.
+- A one-time "do it" goes in `answer:` and approves that action only. A decision for the next times goes in the register of `wiki/concepts/autonomy.md`, in the member's words, for one named type of task.
+- The tuning fills `verdict:` with `false-block` (and corrects the wording of the rule) or `legitimate`.
 
 ## Register a launch
 In the same commit as the novelty, one entry in the block of `wiki/registers/launches.md`:

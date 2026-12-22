@@ -37,7 +37,7 @@ Read this before phase 1 and whenever something fails. Say the fix to the person
 ## Scheduled routines
 | Blocker | How to spot it | Fix |
 |---|---|---|
-| Runs stop waiting for an approval nobody gives | The task fired but the log has no entry; the run asked to approve an action | Switch the task to automatic approval in its settings if the organisation allows it. Otherwise, connectors that need approval are dropped from unattended runs: the report names the lost phases. |
+| A run waits on a permission prompt | The task fired but the log has no entry; the run asked to approve an action | Open the run, read the prompt and answer it. A step that needs an answer nobody is there to give is left out of the scheduled run: the report names it, and the member does it with Claude in a session. |
 | Some runs never happen | Gaps in the log | The app runs only a few scheduled tasks at once and skips the rest silently. Space them at least 15 minutes apart, never on round hours. Run the arbitration first, then the morning routines. |
 | Wrong hour | Runs come too early or too late | Write schedules in the team's own time zone (`CRON_TZ=<zone>`). |
 | The morning report is empty | Few or no captured items | The member's connectors are missing. Run `environment-check`; an empty report is a connector problem, not a calm day. |
