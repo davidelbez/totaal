@@ -29,7 +29,7 @@ Rules: a slug lives in exactly one `skills.txt` (check before adding it). A plug
 
 ## Mode 2 — Add or move a skill
 - `skill-writer` writes the skill. This skill decides **which plugin** it goes to, with the map: the area whose people trigger it, or core if several areas use it.
-- Add the slug to that plugin's `skills.txt` and log `skill_update_needed`. Do not bump or package here: the evening tuning ships it tonight.
+- Add the slug to that plugin's `skills.txt` and log `skill_update_needed`. Do not bump or package here: the next tuning ships it.
 - Until the package is installed, the skill can already be used by reading `wiki/skills/<slug>/SKILL.md` and following it.
 
 ## Mode 3 — Personalise per employee
@@ -44,7 +44,7 @@ Each person's version is **derived**, never hand-made:
 - Any difference between two employees' plugins must come from their preferences. Hand edits to an installed plugin are forbidden: they are lost at the next build.
 
 ## Mode 4 — Ship updates (every day)
-- Versions are bumped once a day, on `main` only: by the evening tuning in simple mode, by the daily arbitration in team mode (right after it merges the day's branches, so every patch of the day is in). Each employee receives their personal build through **their own morning routine** (step 7), which builds it from `main` and presents the files in the report.
+- Versions are bumped once a day, on `main` only: by the tuning in simple mode, by the daily arbitration in team mode (right after it merges the day's branches, so every patch of the day is in). Each employee receives their personal build through **their own morning routine** (step 8), which builds it from `main` and presents the files in the report.
 - New version for each changed plugin = the highest version seen on `main` and on every `origin/run/*` and `origin/session/*` branch, plus 1. Commit the bump before building, so the build stamp (`BUILD.json`) names a commit that holds exactly what was packaged.
 - Never build from a stale base (the branch misses commits of `main`).
 - Never write "remember to reinstall": present the files themselves.

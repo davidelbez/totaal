@@ -5,7 +5,7 @@ description: Writes a job post from the role's real scope, the team's needs and 
 
 # Job post
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - the closest past job post

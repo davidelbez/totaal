@@ -5,7 +5,7 @@ description: Prepares a sales call or meeting from everything already known — 
 
 # Call prep
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - the account folder (card, journal, contacts) or a new prospect folder

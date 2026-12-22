@@ -32,9 +32,10 @@ Go step by step; tick each box in the newcomer's page as it is proven, not as it
 3. **GitHub**: the newcomer has a GitHub account, has **accepted** the invitation to the private wiki repository (the email from GitHub; invitations expire), and has the Write role. They connect GitHub once in Claude; after that they never use it directly. Once the repository is attached (step 5), go through `team-setup/references/preflight.md`. Fix every FIX line with the newcomer, in plain words (`team-setup/references/install-blockers.md`).
 4. **Connectors — the push.** For every tool of the role in `tools-and-access`: is the connector loaded (ToolSearch, then one read call to prove it)? If not, search the registry and show it with SuggestConnectors, with the one-line reason from `environment-check/references/connector-pitch.md`. Insist once per connector: a newcomer who connects their mail, calendar and CRM on day 1 gets a useful morning report on day 2; one who does not gets an empty one. Refusals are written with the date, never re-asked that week.
 5. **Wiki**: attach the repository with push access, clone, open it (`<name>`, `session`, `onboarding`), and show the newcomer what Claude just read (the state of the company, their accounts) in plain words.
-6. **Preferences page**: create `wiki/preferences/<name>.md` from the template — `plugins:` from the role matrix (`wiki/plugins/index.md`), report format, language, morning time, modules refused (none by default).
+6. **Preferences page**: create `wiki/preferences/<name>.md` from the template — `plugins:` from the role matrix (`wiki/plugins/index.md`), the three priorities (asked, never guessed), report format, language, morning time, and the `## My elements` table left empty (silence = Keep; show the catalogue `wiki/routines/routine-elements.md` once).
 7. **Personal plugins**: follow **Build plugins** in `wiki/procedures.md`, present the `.plugin` files, and check each one is enabled once installed. Record the adopted build in the preferences page. Explain in one line that these plugins will change with their use: corrections become rules, and updates arrive in their morning report.
-8. **Morning routine**: create the cloud scheduled task with the pointer prompt; space it from existing tasks (see `wiki/routines/routines-index.md`). Tuning task only if the role patches skills.
+8. **Morning routine**: create the cloud scheduled task with the pointer prompt; space it from existing tasks (see `wiki/routines/routines-index.md`). The tuning runs inside it by default; a separate tuning task only if the member asks for one.
+8b. **Autonomy, in two minutes**: show the levels and the starting lines of `wiki/concepts/autonomy.md`. Say the two sentences that change them ("do it alone from now on", "ask me first") and where everything done alone shows up (the "Done alone by Claude" block of the report, with the way to undo each action).
 9. **First question**: the newcomer asks the wiki one real question; answer with sources and the date of the newest one. Then show the 5 things Claude can take off their plate this week (role pack) and run the first one.
 10. Commit with the three writes; mark `setup_done: true` in the preferences page.
 
@@ -55,10 +56,10 @@ Write `notes/YYYY-MM-DD-onboarding-review-<name>.md`: milestones reached, days t
 Trigger: "<name> is leaving", "offboarding".
 - Every account or topic they own gets a new owner on its card (ask the lead; never decide it).
 - Review their preferences page and, with them, anything durable that lives only in their personal Claude memory → move it into the wiki.
-- List their scheduled tasks to stop, their accesses to remove (with who removes each), their open tasks and recommendations to reassign.
+- List their scheduled tasks to stop, their accesses to remove (with who removes each), their open tasks and recommendations to reassign. Close the level-4 cases they had opened in the autonomy register, and give their single-owner elements a new owner.
 - Write a dated handover note linked from their person page.
 
 ## Rules
-- Never create a task, event or message in someone else's name without their explicit go-ahead on the final text.
+- Never create a task, event or message in someone else's name without their explicit go-ahead on the final text. A newcomer starts with the default levels of the autonomy register; nothing is opened for them by someone else.
 - Never store personal data beyond role and scope: no address, no health, no evaluation.
 - A newcomer's question the wiki could not answer is a gift: log it, every time.

@@ -14,11 +14,12 @@ Every account lives in `wiki/entities/accounts/<status>/<slug>/` from its first 
 - Lines are never rewritten later. Lines from mail, calls or recordings cite their source.
 - Before writing, follow **Check a journal line** in `wiki/procedures.md`: the fact may already be there, or the line may claim an absence the journal contradicts.
 - Do not log noise (acknowledgements, FYIs).
-- A "zero signal" sweep is one short line per account: mailbox, window, received and sent, "0 signal".
+- A sweep is proven once, in the day's sweep page (`sources/YYYY-MM-DD-sweep-<name>.md`: mailbox, window, accounts scanned, "scanned, 0 signal" included), and by the card's `scanned_until`. **Never a "sweep" line in a journal**: a journal holds signals only.
 
 ## The card
-- A stable summary, overwritten when the state changes: what they buy, status, temperature, owner, main contact, risks and open actions, `## Key documents` (one line per document on the shared drive), `## Journal` (pointer + last entry).
-- **Contract end and renewal decision are two separate dates.** The decision usually comes earlier.
+- A stable summary, overwritten when the state changes: what they buy, status, temperature, owner, main contact, risks and open actions, `## Key documents` (one line per document on the shared drive), `## Journal` (a pointer only: a copied last entry is stale the next day).
+- **Contract end and renewal decision are two separate dates.** The decision usually comes earlier. The card's properties are their only home; any other page links to the card (`wiki/concepts/single-source.md`).
+- `mail_domains` and `keywords` attach a mail, a meeting or a working session to the account.
 - Freshness fields: `last_interaction` (last real exchange) and `scanned_until` (mailbox swept up to). A durable gap between them means re-sweep, not "quiet account".
 
 ## People
@@ -29,6 +30,7 @@ Every account lives in `wiki/entities/accounts/<status>/<slug>/` from its first 
 - A commitment still open in the journal is not automatically an open action: check the channel where it would have been done. A promise to send is not proof it was sent — the sending tool is.
 
 ## Signals to route
-- Renewal timing (90/60/30 days before contract end) → recommendation to the owner.
+- Renewal timing (90/60/30 days before contract end) → an action prepared to the end for the owner (the draft, the meeting proposal), in their report.
+- After each new journal line, the renewal pass: is there a renewal or expansion signal, and does every deal of the account have a dated next action?
 - Expansion signals → the card's `## Opportunities and renewal` section, dated, with the source.
 - Product facts → `registers/product-feedback.md`.

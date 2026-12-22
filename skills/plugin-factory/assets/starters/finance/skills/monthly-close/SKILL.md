@@ -5,7 +5,7 @@ description: Runs the monthly close checklist — invoices issued, payments matc
 
 # Monthly close
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - the close checklist page (create it on first use)

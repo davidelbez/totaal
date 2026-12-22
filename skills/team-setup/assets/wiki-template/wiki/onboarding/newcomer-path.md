@@ -25,8 +25,9 @@ linked_pages: [onboarding, first-week-quests, who-is-who]
 - [ ] My personal company plugins are installed and enabled (they will evolve with my use).
 - [ ] Every connector of the role is connected (each one with the reason it matters) — or the refusal is written down.
 - [ ] Claude can open the company wiki for me and tell me the state of the company and of my accounts.
-- [ ] Preferences page created (`wiki/preferences/<name>.md`): report format, schedule, modules.
-- [ ] Morning routine scheduled as a cloud task (a pointer prompt). Tuning scheduled if the role patches skills.
+- [ ] Preferences page created (`wiki/preferences/<name>.md`): my three priorities, report format, schedule, my elements of the routine.
+- [ ] I know what Claude does alone and how to change it ([[autonomy]]): "do it alone", "ask me first".
+- [ ] Morning routine scheduled as a cloud task (a pointer prompt). The tuning runs inside it, unless I keep it as a separate task.
 - [ ] First question asked to the wiki, answered with sources.
 
 ## Week 1 — joining the company

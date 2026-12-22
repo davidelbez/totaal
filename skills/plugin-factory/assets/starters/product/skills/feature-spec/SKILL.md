@@ -5,7 +5,7 @@ description: Writes a feature spec from the feedback register, the decisions and
 
 # Feature spec
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - product-feedback lines on the topic

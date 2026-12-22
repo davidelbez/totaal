@@ -5,7 +5,7 @@ description: Turns a support signal into a clear bug report for the product team
 
 # Bug report
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - the ticket(s), screenshots, the requester's environment

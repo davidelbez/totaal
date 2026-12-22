@@ -5,7 +5,7 @@ description: Sets up an interview loop — stages, interviewers, questions per s
 
 # Interview loop
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - the job post and the role's must-haves

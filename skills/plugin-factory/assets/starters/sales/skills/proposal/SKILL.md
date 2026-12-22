@@ -5,7 +5,7 @@ description: Builds a quote or commercial proposal from the closest past one, th
 
 # Proposal
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - the 2 closest past proposals (shared drive)

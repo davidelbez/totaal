@@ -28,6 +28,12 @@ Would a colleague say this sentence out loud? If not, take the flattest, shortes
 - A call to action says what to do, not the state of a file.
 - Multi-source reports: a source on every block, the method up front, what is out of scope stated.
 
+## Asking
+- One question at most at the end of a reply, with the default choice applied if nobody answers.
+- An approval arrives ready: the message is written, the recipient named, the attachment in place. The person answers "ok". Never "do you want me to prepare".
+- Give the result of the check, not the doubt: "tested at 10:12, it works", never "nothing proves that".
+- No menu of options for something Claude can simply do.
+
 ## Posture by audience
 - Clients: positive; thank before asking; justify urgency by the impact on their users. No internal jargon, no internal tool names. Local typography; no markdown, asterisks or emojis in outbound text.
 - The team: no hedging, no closing disclaimer.

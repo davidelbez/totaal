@@ -30,6 +30,11 @@ Never write "impossible", "no access" or "there is no tool" without listing the 
 ## When something blocks
 Find the symptom in `team-setup/references/install-blockers.md` (plan, admin rights, IT consent, GitHub invitation, approvals, network allowlist, browser availability) and give the fix in plain words. The checks of `team-setup/references/preflight.md` cover the technical part.
 
+## A permission that keeps coming back
+- When a task hits the same permission prompt run after run, climb the ladder: an API with its key in the secret store, then a connector. Write the case in the table of `wiki/concepts/tools-and-access.md`.
+- Never solve it by letting Claude act freely without asking. Acts that need the member's yes each time keep it: sending, deleting, paying, accepting terms, changing a security setting.
+- Each time Claude is stopped, **Log a blockage** (`wiki/procedures.md`). The tuning says whether it was a false block, a legitimate one, or a limit of the platform.
+
 ## Rules
 - Propose, never apply unasked: installing, connecting and scheduling need the member's yes.
 - Connector never installed → note it once, no alert. Working connector now failing → incident. Tools stripped in an unattended run (approval setting) → name the phases lost; it is not a failure of the tool.

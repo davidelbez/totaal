@@ -5,7 +5,7 @@ description: Writes the follow-up after a sales meeting from its transcript — 
 
 # Meeting follow up
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - the meeting transcript (never the AI recap)

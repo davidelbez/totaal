@@ -5,7 +5,7 @@ description: Writes a campaign brief — goal, audience, channel, message, timin
 
 # Campaign brief
 
-> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (evening tuning).
+> Starter skill from Totaal, adapted to {{ORG}} at setup. It is meant to change: every correction and every new habit of the team becomes a rule here (tuning).
 
 ## Inputs
 - past campaigns and their results (read live)

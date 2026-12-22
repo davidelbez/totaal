@@ -30,7 +30,7 @@ Location: `wiki/skills/<slug>/SKILL.md`, optional `references/` (templates, quer
 - Open with when to read what, and a link to the domain summary page of the wiki.
 - Each rule complete in one or two lines, imperative, then `[[link]]` to the wiki page that justifies it. The rule must be complete in the skill — the model follows a link only when it thinks it needs to.
 - Explain why rather than stacking MUST and NEVER. Give concrete input → output examples. Stay general, not fitted to the one case that prompted it.
-- A cross-cutting rule has one home; other skills point to it in one line.
+- A cross-cutting rule has one home; other skills point to it in one line (`wiki/concepts/single-source.md`).
 - Size: target 10–15k characters, body under ~500 lines. Above ~25k, loading gets expensive: move detail to `references/` or the wiki.
 - Stories, measurements, verbatims and decision history go to a dated wiki page, never into the skill.
 
@@ -38,7 +38,8 @@ Location: `wiki/skills/<slug>/SKILL.md`, optional `references/` (templates, quer
 1. Ask `plugin-factory` which plugin it belongs to (the area whose people trigger it, or core if several areas use it); add the slug to exactly that `wiki/plugins/<plugin>/skills.txt`.
 2. Add a row to `wiki/skills/index.md`: slug · what it does · plugin · roles · trigger phrases · owner · date.
 3. Log `skill_update_needed | new skill <slug> → [[page]]` (**Log an entry** in `wiki/procedures.md`).
-4. Commit (**Commit**, same page). Do not bump or package: the evening tuning ships it tonight in everyone's personal build. Until then it can be used by reading `wiki/skills/<slug>/SKILL.md`.
+4. **Register a launch** (same page): one line in `wiki/registers/launches.md` saying what the skill must change, how that is measured and the threshold. The tuning reviews it at day 7 and day 30; a skill nobody triggered is `silent`, which is a failure.
+5. Commit (**Commit**, same page). Do not bump or package: the next tuning ships it in everyone's personal build. Until then it can be used by reading `wiki/skills/<slug>/SKILL.md`.
 
 ## 5. Test when the output can be checked
 Write two or three realistic prompts and compare a run with and without the skill. Keep the prompts in `references/tests.md`.
